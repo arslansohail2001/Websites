@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
-import GlassFolder, { FolderFile, FolderArt } from "./glass-folder-cards";
+import { ArrowRight } from "lucide-react";
+import type { FolderFile, FolderArt } from "./glass-folder-cards";
 import { categoryToSlug } from "@/lib/slug-utils";
 
 export interface CategoryFolderData {
@@ -22,7 +22,7 @@ export const INVITE_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "All",
     label: "All Invites",
     meta: "100+ Designs",
-    image: "/assets/ethnic-bg/mughal-palace.svg",
+    image: "/assets/invites/tri-1.jpg",
     art: "none",
     tone: "dark",
     seed: 7,
@@ -52,7 +52,7 @@ export const INVITE_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Royal",
     label: "Royal Foil",
     meta: "Gold Leaf & Velvet",
-    image: "/assets/ethnic-bg/rajasthani-sunset.svg",
+    image: "/assets/invites/sh-3.jpg",
     art: "none",
     tone: "dark",
     seed: 25,
@@ -82,7 +82,7 @@ export const INVITE_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Digital",
     label: "Digital Print",
     meta: "Contemporary Desi",
-    image: "/assets/ethnic-bg/heritage-fort.svg",
+    image: "/assets/invites/p-1.jpg",
     art: "none",
     tone: "light",
     seed: 42,
@@ -97,7 +97,7 @@ export const INVITE_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Floral",
     label: "Floral Suites",
     meta: "Gul & Botanics",
-    image: "/assets/ethnic-bg/kashmir-floral.svg",
+    image: "/assets/invites/1.jpg",
     art: "none",
     tone: "light",
     seed: 58,
@@ -112,7 +112,7 @@ export const INVITE_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Box Invitation",
     label: "Royal Box Suites",
     meta: "Cushioned Velvet",
-    image: "/assets/ethnic-bg/valima-night.svg",
+    image: "/assets/boxes/10.jpg",
     art: "none",
     tone: "dark",
     seed: 69,
@@ -130,7 +130,7 @@ export const BOXES_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "All",
     label: "All Box Sets",
     meta: "36+ Designs",
-    image: "/assets/ethnic-bg/valima-night.svg",
+    image: "/assets/boxes/10.jpg",
     art: "none",
     tone: "dark",
     seed: 14,
@@ -145,7 +145,7 @@ export const BOXES_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Favor Box",
     label: "Favor Boxes",
     meta: "Satin & Velvet",
-    image: "/assets/ethnic-bg/pichwai-garden.svg",
+    image: "/assets/boxes/1.jpg",
     art: "none",
     tone: "light",
     seed: 22,
@@ -159,7 +159,7 @@ export const BOXES_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Announcement Box",
     label: "Announcement",
     meta: "Grand Suites",
-    image: "/assets/ethnic-bg/mughal-palace.svg",
+    image: "/assets/boxes/11.jpg",
     art: "none",
     tone: "dark",
     seed: 35,
@@ -173,7 +173,7 @@ export const BOXES_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Card Box",
     label: "Card Boxes",
     meta: "Foiled & Monogram",
-    image: "/assets/ethnic-bg/kashmir-floral.svg",
+    image: "/assets/boxes/2-1.jpg",
     art: "none",
     tone: "light",
     seed: 48,
@@ -187,7 +187,7 @@ export const BOXES_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Rigid Box",
     label: "Rigid Boxes",
     meta: "Sturdy & Premium",
-    image: "/assets/ethnic-bg/marble-pavilion.svg",
+    image: "/assets/boxes/1-1.jpg",
     art: "none",
     tone: "light",
     seed: 57,
@@ -201,7 +201,7 @@ export const BOXES_CATEGORY_FOLDERS: CategoryFolderData[] = [
     category: "Packaging",
     label: "Packaging",
     meta: "Bespoke Solutions",
-    image: "/assets/ethnic-bg/rajasthani-sunset.svg",
+    image: "/assets/boxes/12a.jpg",
     art: "none",
     tone: "light",
     seed: 64,
@@ -229,58 +229,51 @@ export default function CategoryFolders({
   type = "invites",
 }: CategoryFoldersProps) {
   const router = useRouter();
-  const cardWidth = 260;
 
   return (
     <div className="relative w-full my-8">
       {/* Category header */}
-      <div className="flex items-center justify-center mb-6 px-1">
+      <div className="flex items-center justify-center mb-8 px-1">
         <span className="text-xs uppercase tracking-widest text-[#6B6B6B] font-medium flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-[#C9A84C] animate-pulse"></span>
           Explore Collections
         </span>
       </div>
 
-      {/* 4 categories per row with left-aligned second row */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[1140px] mx-auto pb-8 pt-2 px-2 justify-items-center">
-        {folders.map((item, idx) => {
+      {/* Editorial photo cards grid matching reference layout */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[1140px] mx-auto pb-8 pt-2 px-2">
+        {folders.map((item) => {
           const isActive = activeCategory === item.category;
           const slug = categoryToSlug(item.category);
+          const mainImage = item.image || item.files[0]?.image || "/assets/invites/sh-3.jpg";
           return (
             <div
               key={item.category}
-              className={`transition-all duration-300 p-1 cursor-pointer flex flex-col items-center ${
-                isActive ? "opacity-100" : "opacity-85 hover:opacity-100"
-              }`}
+              className="group cursor-pointer flex flex-col w-full"
               onClick={() => {
                 onSelectCategory(item.category);
                 router.push(`/portfolio/${slug}?type=${type}`);
               }}
             >
-              <GlassFolder
-                label={item.label}
-                meta={item.meta}
-                art={item.art}
-                image={item.image}
-                tone="light"
-                seed={item.seed}
-                files={item.files}
-                open={false}
-                onFileSelect={(file) => {
-                  onSelectCategory(item.category);
-                  onFileSelect?.(file);
-                }}
-                width={cardWidth}
-                appearDelay={idx * 60}
-              />
-              <div className="text-center mt-3 flex flex-col items-center">
-                <span
-                  className={`text-xs tracking-wider uppercase transition-colors ${
-                    isActive ? "text-[#C9A84C] font-semibold" : "text-[#1A1A1A]/70 hover:text-[#C9A84C]"
-                  }`}
-                >
-                  {item.category === "All" ? "View All" : item.category}
+              <div className="relative aspect-square w-full overflow-hidden bg-[#F3EFE8]">
+                <img
+                  src={mainImage}
+                  alt={item.label}
+                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                />
+              </div>
+              <div
+                className={`mt-3 flex items-center gap-1.5 transition-colors ${
+                  isActive ? "text-[#C9A84C]" : "text-[#1A1A1A] group-hover:text-[#C9A84C]"
+                }`}
+              >
+                <span className="font-serif text-base md:text-lg tracking-tight">
+                  {item.label}
                 </span>
+                <ArrowRight
+                  size={16}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
               </div>
             </div>
           );
