@@ -14,7 +14,7 @@ export default function InvitesGallery({ images = [] }: InvitesGalleryProps) {
   const [activeFilter, setActiveFilter] = useState("All");
 
   return (
-    <section id="invites" className="bg-white py-24 px-4 sm:px-6 md:px-8">
+    <section id="invites" className="bg-white pt-12 md:pt-14 pb-24 px-4 sm:px-6 md:px-8">
       <div className="max-w-7xl mx-auto">
         <SectionHeading
           eyebrow="SEE WHAT WE OFFER"

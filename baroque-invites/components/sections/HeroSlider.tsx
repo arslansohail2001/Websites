@@ -62,7 +62,7 @@ export default function HeroSlider() {
   };
 
   return (
-    <section id="top" className="relative h-screen overflow-hidden">
+    <section id="top" className="relative h-[68vh] md:h-[70vh] min-h-[480px] max-h-[680px] overflow-hidden">
       <div ref={emblaRef} className="h-full overflow-hidden">
         <div className="flex h-full">
           {SLIDES.map((slide, i) => (
@@ -76,17 +76,17 @@ export default function HeroSlider() {
               <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
 
               {/* Text content */}
-              <div className="absolute bottom-0 left-0 right-0 px-8 md:px-16 pb-20 md:pb-28">
+              <div className="absolute bottom-0 left-0 right-0 px-8 md:px-16 pt-24 pb-16 md:pb-20">
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.2 }}
                 >
-                  <span className="section-eyebrow block mb-4">{slide.eyebrow}</span>
-                  <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl text-white font-medium leading-tight whitespace-pre-line mb-4">
+                  <span className="section-eyebrow block mb-3">{slide.eyebrow}</span>
+                  <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white font-medium leading-tight whitespace-pre-line mb-3">
                     {slide.heading}
                   </h1>
-                  <p className="text-white/80 font-light text-base md:text-lg mb-8 max-w-lg">
+                  <p className="text-white/80 font-light text-sm md:text-base mb-6 max-w-lg">
                     {slide.subtext}
                   </p>
                   <a
@@ -103,7 +103,7 @@ export default function HeroSlider() {
       </div>
 
       {/* Dot navigation */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-10">
         {SLIDES.map((_, i) => (
           <button
             key={i}

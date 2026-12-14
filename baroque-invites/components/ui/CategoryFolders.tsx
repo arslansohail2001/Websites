@@ -4,8 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import GlassFolder, { FolderFile, FolderArt } from "./glass-folder-cards";
-import EnvelopeCard from "./EnvelopeCard";
-import BoxCard from "./BoxCard";
 import { categoryToSlug } from "@/lib/slug-utils";
 
 export interface CategoryFolderData {
@@ -259,53 +257,22 @@ export default function CategoryFolders({
                 router.push(`/portfolio/${slug}?type=${type}`);
               }}
             >
-              {item.category.toLowerCase() === "royal" && type === "invites" ? (
-                <EnvelopeCard
-                  label="Royal Foil"
-                  meta={item.meta}
-                  width={cardWidth}
-                  open={isActive}
-                  files={item.files}
-                  variant="royal"
-                />
-              ) : item.category.toLowerCase() === "new arrival" && type === "invites" ? (
-                <EnvelopeCard
-                  label="New Arrival"
-                  meta={item.meta}
-                  width={cardWidth}
-                  open={isActive}
-                  files={item.files}
-                  variant="floral"
-                />
-              ) : item.category.toLowerCase() === "acrylic" && type === "invites" ? (
-                <BoxCard
-                  label="Crystal Acrylic"
-                  meta={item.meta}
-                  width={cardWidth}
-                  open={isActive}
-                  files={item.files}
-                />
-              ) : (
-                <GlassFolder
-                  label={item.label}
-                  meta={item.meta}
-                  art={item.art}
-                  image={item.image}
-                  tone={item.tone}
-                  seed={item.seed}
-                  files={item.files}
-                  open={isActive}
-                  onOpenChange={(open) => {
-                    if (open) onSelectCategory(item.category);
-                  }}
-                  onFileSelect={(file) => {
-                    onSelectCategory(item.category);
-                    onFileSelect?.(file);
-                  }}
-                  width={cardWidth}
-                  appearDelay={idx * 60}
-                />
-              )}
+              <GlassFolder
+                label={item.label}
+                meta={item.meta}
+                art={item.art}
+                image={item.image}
+                tone="light"
+                seed={item.seed}
+                files={item.files}
+                open={false}
+                onFileSelect={(file) => {
+                  onSelectCategory(item.category);
+                  onFileSelect?.(file);
+                }}
+                width={cardWidth}
+                appearDelay={idx * 60}
+              />
               <div className="text-center mt-3 flex flex-col items-center">
                 <span
                   className={`text-xs tracking-wider uppercase transition-colors ${
