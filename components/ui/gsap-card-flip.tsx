@@ -155,31 +155,35 @@ export default function GsapFlipCard({
   const isMobile = stageWidth > 0 && stageWidth < 768;
   const isNarrow = stageWidth > 0 && stageWidth < 900;
   const railCount = Math.max(items.length - 1, 0);
+  const cols = Math.max(1, Math.ceil(railCount / 2));
   const scale = isNarrow ? Math.min(1, stageWidth / 900) : 1;
   const railX = Math.max(24, stageWidth * 0.04);
-  const hW = Math.min(heroWidth * scale, stageWidth * 0.4);
+  const hW = Math.min(heroWidth * scale, stageWidth * 0.38);
   const hH = heroHeight * (hW / heroWidth || 1);
   const heroX = stageWidth - hW - railX;
   const leftAreaW = Math.max(260, heroX - railX - 24);
-  const gap = Math.max(8, thumbGap * scale);
-  const tW = railCount > 0 ? Math.min(165 * scale, (leftAreaW - (railCount - 1) * gap) / railCount) : thumbWidth * scale;
-  const tH = tW * 1.4;
+  const gap = Math.max(18, 20 * scale);
+  const tW = railCount > 0 ? Math.min(210 * scale, (leftAreaW - (cols - 1) * gap) / cols) : thumbWidth * scale;
+  const tH = tW * 1.15;
 
   const slotBox = useCallback(
     (slot: number) => {
       if (slot === 0) {
         return { x: heroX, y: 0, w: hW, h: hH, r: rounded * scale, z: items.length + 1 };
       }
+      const idx = slot - 1;
+      const row = Math.floor(idx / cols);
+      const col = idx % cols;
       return {
-        x: railX + (slot - 1) * (tW + gap),
-        y: -135 * scale,
+        x: railX + col * (tW + gap),
+        y: -175 * scale + row * (tH + 115 * scale),
         w: tW,
-        h: tH,
+        h: tH + 74,
         r: rounded * 0.55 * scale,
         z: items.length - slot,
       };
     },
-    [heroX, hW, hH, railX, tW, tH, gap, rounded, scale, items.length]
+    [heroX, hW, hH, railX, cols, tW, tH, gap, rounded, scale, items.length]
   );
 
   const select = useCallback(
@@ -348,53 +352,17 @@ export default function GsapFlipCard({
             </div>
           )}
 
-          <div>
-            <h2
-              onClick={() => heroItem && onSelectHero?.(heroItem, heroItemIndex)}
-              className="font-serif text-3xl leading-[1.05] m-0 font-normal tracking-[-0.02em] cursor-pointer hover:text-[#C9A84C] transition-colors"
-            >
-              {heroItem?.label ?? title}
-            </h2>
-            <p className="text-xs uppercase tracking-widest mt-2 mb-3" style={{ color: mutedColor }}>
-              {meta}
-            </p>
-            <div
-              className="mt-2 h-[calc(var(--hxs-cap-line)*var(--hxs-cap-lines))] max-md:[--hxs-cap-line:var(--hxs-cap-line-sm)]"
-              style={
-                {
-                  "--hxs-cap-line": CAPTION_MOBILE_LINE,
-                  "--hxs-cap-line-sm": CAPTION_MOBILE_LINE_SM,
-                  "--hxs-cap-lines": captionLines,
-                } as CSSProperties
-              }
-            >
-              <p ref={captionRef} className="text-sm text-left m-0 leading-normal">
-                {activeCaption}
-              </p>
-            </div>
-            {onSelectHero && heroItem && (
-              <button
-                type="button"
-                onClick={() => onSelectHero(heroItem, heroItemIndex)}
-                className="mt-4 inline-flex items-center gap-2 border border-[#C9A84C] text-[#1A1A1A] hover:bg-[#C9A84C] hover:text-black transition-colors px-5 py-2 rounded-full text-xs uppercase tracking-wider font-medium"
-              >
-                <span>View Collection</span>
-                <ArrowRight size={14} />
-              </button>
-            )}
-          </div>
-
-          <div className="grid grid-cols-3 gap-3">
+          <div className="grid grid-cols-2 gap-4">
             {order.slice(1).map((itemIndex) => {
               const item = items[itemIndex];
               if (!item) return null;
               return (
-                <div key={item.id ?? itemIndex} className="flex flex-col items-center gap-1.5">
+                <div key={item.id ?? itemIndex} className="group flex flex-col items-center gap-2">
                   <button
                     type="button"
                     onClick={() => select(itemIndex)}
                     aria-label={item.alt ?? item.caption ?? `Image ${itemIndex + 1}`}
-                    className="relative p-0 border-none overflow-hidden aspect-4/5 w-full bg-[#d8d8d4] [-webkit-tap-highlight-color:transparent]"
+                    className="relative p-0 border-none overflow-hidden aspect-4/5 w-full bg-[#d8d8d4] shadow-md transition-all duration-300 ease-out group-hover:-translate-y-1.5 group-hover:scale-[1.02] active:scale-[0.98] [-webkit-tap-highlight-color:transparent]"
                     style={{ borderRadius: rounded * 0.6 }}
                   >
                     <img
@@ -404,13 +372,16 @@ export default function GsapFlipCard({
                       className="absolute inset-0 h-full w-full object-cover"
                     />
                   </button>
+                  <span className="text-xs font-serif text-[#1A1A1A] truncate w-full text-center">
+                    {item.label ?? item.alt}
+                  </span>
                   {onSelectHero && (
                     <button
                       type="button"
                       onClick={() => onSelectHero(item, itemIndex)}
-                      className="inline-flex items-center gap-1 border border-[#C9A84C]/60 text-[#1A1A1A] hover:bg-[#C9A84C] hover:text-black transition-colors px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-medium"
+                      className="inline-flex items-center gap-1 border border-[#C9A84C]/60 text-[#1A1A1A] hover:bg-[#C9A84C] hover:text-black transition-colors px-3 py-1 rounded-full text-[10px] uppercase tracking-wider font-medium"
                     >
-                      <span>View</span>
+                      <span>View Collection</span>
                       <ArrowRight size={10} />
                     </button>
                   )}
@@ -426,7 +397,7 @@ export default function GsapFlipCard({
   return (
     <div
       ref={rootRef}
-      className={`hxs-gsap-flip-card relative w-full min-h-[760px] overflow-hidden ${className}`}
+      className={`hxs-gsap-flip-card relative w-full min-h-[820px] overflow-hidden ${className}`}
       style={{ background: backgroundColor, color: textColor }}
     >
       {showCounter && (
@@ -436,42 +407,7 @@ export default function GsapFlipCard({
         </div>
       )}
 
-      <div ref={stageRef} className="relative w-full min-h-[680px]">
-        <div
-          className="absolute z-30"
-          style={{
-            left: railX,
-            top: `calc(50% + ${Math.round(tH / 2 - 90 * scale)}px)`,
-            maxWidth: leftAreaW,
-          }}
-        >
-          <h2
-            onClick={() => heroItem && onSelectHero?.(heroItem, heroItemIndex)}
-            className="font-serif text-3xl lg:text-4xl leading-[1.08] font-normal tracking-[-0.02em] m-0 cursor-pointer hover:text-[#C9A84C] transition-colors"
-          >
-            {heroItem?.label ?? title}
-          </h2>
-          <p className="text-xs uppercase tracking-widest mt-3 mb-4 mx-0" style={{ color: mutedColor }}>
-            {meta}
-          </p>
-          <p className="text-sm leading-[1.65] m-0 text-[#4A4A4A]">{description}</p>
-          <div className="mt-5" style={{ height: `${CAPTION_LINE_VW * captionLines}vw` }}>
-            <p ref={captionRef} className="text-sm text-left leading-[1.4] m-0">
-              {activeCaption}
-            </p>
-          </div>
-          {onSelectHero && heroItem && (
-            <button
-              type="button"
-              onClick={() => onSelectHero(heroItem, heroItemIndex)}
-              className="mt-5 inline-flex items-center gap-2 border border-[#C9A84C] text-[#1A1A1A] hover:bg-[#C9A84C] hover:text-black transition-colors px-6 py-2.5 rounded-full text-xs uppercase tracking-wider font-medium cursor-pointer"
-            >
-              <span>View Collection</span>
-              <ArrowRight size={14} />
-            </button>
-          )}
-        </div>
-
+      <div ref={stageRef} className="relative w-full min-h-[760px]">
         {items.map((item, itemIndex) => {
           const isHero = itemIndex === heroItemIndex;
           return (
@@ -484,15 +420,40 @@ export default function GsapFlipCard({
               aria-label={item.alt ?? item.caption ?? `Image ${itemIndex + 1}`}
               aria-current={isHero || undefined}
               tabIndex={isHero ? -1 : 0}
-              className="p-0 border-none bg-[#d8d8d4] overflow-hidden shadow-[0_18px_40px_-24px_rgba(0,0,0,0.45)] [-webkit-tap-highlight-color:transparent] cursor-pointer"
+              className="group p-0 border-none bg-transparent [-webkit-tap-highlight-color:transparent] cursor-pointer flex flex-col items-center"
               style={cardStyle(itemIndex)}
             >
-              <img
-                src={item.image}
-                alt={item.alt ?? ""}
-                draggable={false}
-                className="absolute inset-0 h-full w-full object-cover rounded-[inherit]"
-              />
+              <div
+                className="relative flex-1 w-full overflow-hidden bg-[#d8d8d4] shadow-[0_18px_40px_-24px_rgba(0,0,0,0.45)] transition-all duration-300 ease-out group-hover:-translate-y-2 group-hover:scale-[1.03] group-hover:shadow-[0_24px_48px_-18px_rgba(0,0,0,0.45)]"
+                style={{ borderRadius: isHero ? rounded * scale : rounded * 0.55 * scale }}
+              >
+                <img
+                  src={item.image}
+                  alt={item.alt ?? ""}
+                  draggable={false}
+                  className="absolute inset-0 h-full w-full object-cover"
+                />
+              </div>
+              {!isHero && (
+                <div className="mt-2 w-full flex flex-col items-center text-center gap-1">
+                  <span className="text-xs font-serif text-[#1A1A1A] truncate w-full">
+                    {item.label ?? item.alt}
+                  </span>
+                  {onSelectHero && (
+                    <span
+                      role="link"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onSelectHero(item, itemIndex);
+                      }}
+                      className="inline-flex items-center gap-1 border border-[#C9A84C]/60 text-[#1A1A1A] hover:bg-[#C9A84C] hover:text-black transition-colors px-3 py-1 rounded-full text-[10px] uppercase tracking-wider font-medium"
+                    >
+                      <span>View Collection</span>
+                      <ArrowRight size={10} />
+                    </span>
+                  )}
+                </div>
+              )}
             </button>
           );
         })}
