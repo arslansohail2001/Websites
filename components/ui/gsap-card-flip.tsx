@@ -156,31 +156,30 @@ export default function GsapFlipCard({
   const isNarrow = stageWidth > 0 && stageWidth < 900;
   const railCount = Math.max(items.length - 1, 0);
   const scale = isNarrow ? Math.min(1, stageWidth / 900) : 1;
-  const tW = thumbWidth * scale;
-  const tH = thumbHeight * scale;
-  const gap = thumbGap * scale;
-  const hW = Math.min(heroWidth * scale, stageWidth * 0.42);
+  const railX = Math.max(24, stageWidth * 0.04);
+  const hW = Math.min(heroWidth * scale, stageWidth * 0.4);
   const hH = heroHeight * (hW / heroWidth || 1);
-  const railX = Math.max(24, stageWidth * 0.045);
   const heroX = stageWidth - hW - railX;
+  const leftAreaW = Math.max(260, heroX - railX - 24);
+  const gap = Math.max(8, thumbGap * scale);
+  const tW = railCount > 0 ? Math.min(165 * scale, (leftAreaW - (railCount - 1) * gap) / railCount) : thumbWidth * scale;
+  const tH = tW * 1.4;
 
   const slotBox = useCallback(
     (slot: number) => {
       if (slot === 0) {
         return { x: heroX, y: 0, w: hW, h: hH, r: rounded * scale, z: items.length + 1 };
       }
-      const railHeight = railCount * tH + (railCount - 1) * gap;
-      const top = -railHeight / 2 + (slot - 1) * (tH + gap);
       return {
-        x: railX,
-        y: top + tH / 2,
+        x: railX + (slot - 1) * (tW + gap),
+        y: -135 * scale,
         w: tW,
         h: tH,
-        r: rounded * 0.6 * scale,
+        r: rounded * 0.55 * scale,
         z: items.length - slot,
       };
     },
-    [heroX, hW, hH, railX, tW, tH, gap, railCount, rounded, scale, items.length]
+    [heroX, hW, hH, railX, tW, tH, gap, rounded, scale, items.length]
   );
 
   const select = useCallback(
@@ -350,7 +349,10 @@ export default function GsapFlipCard({
           )}
 
           <div>
-            <h2 className="font-serif text-3xl leading-[1.05] m-0 font-normal tracking-[-0.02em]">
+            <h2
+              onClick={() => heroItem && onSelectHero?.(heroItem, heroItemIndex)}
+              className="font-serif text-3xl leading-[1.05] m-0 font-normal tracking-[-0.02em] cursor-pointer hover:text-[#C9A84C] transition-colors"
+            >
               {heroItem?.label ?? title}
             </h2>
             <p className="text-xs uppercase tracking-widest mt-2 mb-3" style={{ color: mutedColor }}>
@@ -387,21 +389,32 @@ export default function GsapFlipCard({
               const item = items[itemIndex];
               if (!item) return null;
               return (
-                <button
-                  key={item.id ?? itemIndex}
-                  type="button"
-                  onClick={() => select(itemIndex)}
-                  aria-label={item.alt ?? item.caption ?? `Image ${itemIndex + 1}`}
-                  className="relative p-0 border-none overflow-hidden aspect-4/5 w-full bg-[#d8d8d4] [-webkit-tap-highlight-color:transparent]"
-                  style={{ borderRadius: rounded * 0.6 }}
-                >
-                  <img
-                    src={item.image}
-                    alt={item.alt ?? ""}
-                    draggable={false}
-                    className="absolute inset-0 h-full w-full object-cover"
-                  />
-                </button>
+                <div key={item.id ?? itemIndex} className="flex flex-col items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => select(itemIndex)}
+                    aria-label={item.alt ?? item.caption ?? `Image ${itemIndex + 1}`}
+                    className="relative p-0 border-none overflow-hidden aspect-4/5 w-full bg-[#d8d8d4] [-webkit-tap-highlight-color:transparent]"
+                    style={{ borderRadius: rounded * 0.6 }}
+                  >
+                    <img
+                      src={item.image}
+                      alt={item.alt ?? ""}
+                      draggable={false}
+                      className="absolute inset-0 h-full w-full object-cover"
+                    />
+                  </button>
+                  {onSelectHero && (
+                    <button
+                      type="button"
+                      onClick={() => onSelectHero(item, itemIndex)}
+                      className="inline-flex items-center gap-1 border border-[#C9A84C]/60 text-[#1A1A1A] hover:bg-[#C9A84C] hover:text-black transition-colors px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-medium"
+                    >
+                      <span>View</span>
+                      <ArrowRight size={10} />
+                    </button>
+                  )}
+                </div>
               );
             })}
           </div>
@@ -423,14 +436,19 @@ export default function GsapFlipCard({
         </div>
       )}
 
-      <div ref={stageRef} className="relative w-full min-h-[760px]">
+      <div ref={stageRef} className="relative w-full min-h-[680px]">
         <div
-          className={`absolute top-1/2 -translate-y-1/2 max-w-[260px] lg:max-w-[300px] z-30 ${
-            isNarrow ? "hidden" : "block"
-          }`}
-          style={{ left: railX + tW + Math.max(48, stageWidth * 0.06) }}
+          className="absolute z-30"
+          style={{
+            left: railX,
+            top: `calc(50% + ${Math.round(tH / 2 - 90 * scale)}px)`,
+            maxWidth: leftAreaW,
+          }}
         >
-          <h2 className="font-serif text-3xl lg:text-4xl leading-[1.08] font-normal tracking-[-0.02em] m-0">
+          <h2
+            onClick={() => heroItem && onSelectHero?.(heroItem, heroItemIndex)}
+            className="font-serif text-3xl lg:text-4xl leading-[1.08] font-normal tracking-[-0.02em] m-0 cursor-pointer hover:text-[#C9A84C] transition-colors"
+          >
             {heroItem?.label ?? title}
           </h2>
           <p className="text-xs uppercase tracking-widest mt-3 mb-4 mx-0" style={{ color: mutedColor }}>
