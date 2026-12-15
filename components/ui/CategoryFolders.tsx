@@ -1,8 +1,8 @@
 "use client";
 
-import React from "react";
+import React, { useMemo } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowRight } from "lucide-react";
+import GsapFlipCard, { type GsapFlipCardItem } from "./gsap-card-flip";
 import type { FolderFile, FolderArt } from "./glass-folder-cards";
 import { categoryToSlug } from "@/lib/slug-utils";
 
@@ -230,55 +230,47 @@ export default function CategoryFolders({
 }: CategoryFoldersProps) {
   const router = useRouter();
 
+  const flipItems: GsapFlipCardItem[] = useMemo(
+    () =>
+      folders.map((item) => ({
+        id: item.category,
+        image: item.image || item.files[0]?.image || "/assets/invites/sh-3.jpg",
+        alt: item.label,
+        label: item.label,
+        caption: `${item.meta} — Tap to view all ${item.label} designs.`,
+      })),
+    [folders]
+  );
+
   return (
-    <div className="relative w-full my-8">
+    <div className="relative w-full my-4">
       {/* Category header */}
-      <div className="flex items-center justify-center mb-8 px-1">
+      <div className="flex items-center justify-center mb-2 px-1">
         <span className="text-xs uppercase tracking-widest text-[#6B6B6B] font-medium flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-[#C9A84C] animate-pulse"></span>
           Explore Collections
         </span>
       </div>
 
-      {/* Editorial photo cards grid matching reference layout */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[1140px] mx-auto pb-8 pt-2 px-2">
-        {folders.map((item) => {
-          const isActive = activeCategory === item.category;
+      {/* GSAP Flip Card Gallery */}
+      <GsapFlipCard
+        items={flipItems}
+        title={type === "boxes" ? "Luxury Boxes" : "Wedding Invites"}
+        meta={type === "boxes" ? "Keepsake & Rigid Packaging" : "Bespoke Stationery Suites"}
+        description="Tap any frame to bring it forward, or click View Collection to browse the full gallery."
+        backgroundColor="#ffffff"
+        textColor="#1A1A1A"
+        mutedColor="#6B6B6B"
+        rounded={16}
+        showCounter={false}
+        onSelectHero={(_, idx) => {
+          const item = folders[idx];
+          if (!item) return;
+          onSelectCategory(item.category);
           const slug = categoryToSlug(item.category);
-          const mainImage = item.image || item.files[0]?.image || "/assets/invites/sh-3.jpg";
-          return (
-            <div
-              key={item.category}
-              className="group cursor-pointer flex flex-col w-full"
-              onClick={() => {
-                onSelectCategory(item.category);
-                router.push(`/portfolio/${slug}?type=${type}`);
-              }}
-            >
-              <div className="relative aspect-square w-full overflow-hidden bg-[#F3EFE8]">
-                <img
-                  src={mainImage}
-                  alt={item.label}
-                  className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                />
-              </div>
-              <div
-                className={`mt-3 flex items-center gap-1.5 transition-colors ${
-                  isActive ? "text-[#C9A84C]" : "text-[#1A1A1A] group-hover:text-[#C9A84C]"
-                }`}
-              >
-                <span className="font-serif text-base md:text-lg tracking-tight">
-                  {item.label}
-                </span>
-                <ArrowRight
-                  size={16}
-                  className="transition-transform duration-300 group-hover:translate-x-1"
-                />
-              </div>
-            </div>
-          );
-        })}
-      </div>
+          router.push(`/portfolio/${slug}?type=${type}`);
+        }}
+      />
     </div>
   );
 }
