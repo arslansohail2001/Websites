@@ -5,9 +5,10 @@ import StatsCounter from "@/components/sections/StatsCounter";
 import AboutSection from "@/components/sections/AboutSection";
 import ContactSection from "@/components/sections/ContactSection";
 import InstagramFeed from "@/components/sections/InstagramFeed";
-import { sanityClient } from "@/lib/sanity";
-import { INVITES_GALLERY_QUERY, BOXES_GALLERY_QUERY } from "@/lib/sanity.queries";
-import { placeholderInvites, placeholderBoxes } from "@/lib/placeholder-data";
+import { placeholderInvites, placeholderBoxes, type GalleryImage } from "@/lib/placeholder-data";
+import { promises as fs } from "fs";
+import path from "path";
+import { connection } from "next/server";
 
 interface InstagramPost {
   id: string;
@@ -45,24 +46,41 @@ async function getInstagramPosts(): Promise<InstagramPost[]> {
   }
 }
 
-async function getSanityGallery(query: string) {
-  "use cache";
+async function getCustomDesigns(): Promise<GalleryImage[]> {
   try {
-    return await sanityClient.fetch(query);
+    const filePath = path.join(process.cwd(), "data", "custom-designs.json");
+    const raw = await fs.readFile(filePath, "utf-8");
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) return parsed;
+    if (parsed && typeof parsed === "object") return Object.values(parsed);
+    return [];
   } catch {
-    return null;
+    return [];
   }
 }
 
+function mergeDesigns(base: GalleryImage[], custom: GalleryImage[], galleryType: "invites" | "boxes"): GalleryImage[] {
+  const map = new Map<string, GalleryImage>();
+  for (const item of base) {
+    map.set(item._id, item);
+  }
+  for (const item of custom) {
+    if (item.galleryType === galleryType) {
+      map.set(item._id, item);
+    }
+  }
+  return Array.from(map.values());
+}
+
 export default async function HomePage() {
-  const [invitesSanity, boxesSanity, instagramPosts] = await Promise.all([
-    getSanityGallery(INVITES_GALLERY_QUERY),
-    getSanityGallery(BOXES_GALLERY_QUERY),
+  await connection();
+  const [instagramPosts, customDesigns] = await Promise.all([
     getInstagramPosts(),
+    getCustomDesigns(),
   ]);
 
-  const invitesImages = invitesSanity || placeholderInvites;
-  const boxesImages = boxesSanity || placeholderBoxes;
+  const invitesImages = mergeDesigns(placeholderInvites, customDesigns, "invites");
+  const boxesImages = mergeDesigns(placeholderBoxes, customDesigns, "boxes");
 
   return (
     <>

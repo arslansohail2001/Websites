@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Layers, Ruler, Box } from "lucide-react";
 import type { GalleryImage } from "@/lib/placeholder-data";
+import { SUB_IMAGES_BY_FILENAME } from "@/lib/sub-images";
 
 export interface DesignDetailModalProps {
   isOpen: boolean;
@@ -65,20 +66,24 @@ export default function DesignDetailModal({
 
   const currentDesign = images[selectedDesignIndex] || images[0];
 
-  // 5 detail views of the exact same design picture (not other products)
-  const suiteViews = [
-    { label: "Full Suite", transform: "scale-100 object-center" },
-    { label: "Detail View", transform: "scale-115 object-center" },
-    { label: "Top Header", transform: "scale-120 object-top" },
-    { label: "Script & Foil", transform: "scale-125 object-bottom" },
-    { label: "Embossed Seal", transform: "scale-115 object-right" },
-  ];
+  // Build sub-images: prefer Sanity subImages if uploaded, otherwise use public/images map
+  const explicitSubImages = (currentDesign as GalleryImage & { subImages?: string[] }).subImages;
+  const filename = currentDesign.imageUrl.split("/").pop() || "";
+  const mappedSubImages = SUB_IMAGES_BY_FILENAME[filename];
+  const subImages: string[] =
+    explicitSubImages && explicitSubImages.length > 0
+      ? [currentDesign.imageUrl, ...explicitSubImages.filter((u) => u && u !== currentDesign.imageUrl)]
+      : mappedSubImages && mappedSubImages.length > 0
+      ? mappedSubImages
+      : [currentDesign.imageUrl];
+
+  const activeImageUrl = subImages[activeThumbIndex] || currentDesign.imageUrl;
 
   // WhatsApp inquiry URL with pre-filled specs & image link
   const designName = currentDesign.title || `${category} Suite`;
-  const imageLink = currentDesign.imageUrl.startsWith("http")
-    ? currentDesign.imageUrl
-    : `${origin || ""}${currentDesign.imageUrl.startsWith("/") ? "" : "/"}${currentDesign.imageUrl}`;
+  const imageLink = activeImageUrl.startsWith("http")
+    ? activeImageUrl
+    : `${origin || ""}${activeImageUrl.startsWith("/") ? "" : "/"}${activeImageUrl}`;
 
   const whatsappText = encodeURIComponent(
     `Hello Baroque Invites! I am inquiring about the ${designName}.\n\n` +
@@ -134,41 +139,39 @@ export default function DesignDetailModal({
               {/* Main Image Frame */}
               <div className="relative w-full aspect-[4/4] sm:aspect-[4/3.8] rounded-2xl overflow-hidden bg-[#F0ECE1] shadow-md border border-black/5">
                 <Image
-                  src={currentDesign.imageUrl}
+                  src={activeImageUrl}
                   alt={currentDesign.altText || currentDesign.title}
                   fill
-                  className={`object-cover transition-all duration-500 ease-out ${
-                    suiteViews[activeThumbIndex]?.transform || "scale-100 object-center"
-                  }`}
+                  className="object-cover transition-all duration-300 ease-out"
                   sizes="(max-width: 1024px) 90vw, 500px"
                   priority
                 />
               </div>
 
-              {/* Thumbnail Strip (5 views of the same design picture, without arrows) */}
+              {/* Thumbnail Strip (Sub-images for the selected design) */}
               <div
                 ref={thumbScrollRef}
                 className="w-full flex items-center justify-center gap-2.5 sm:gap-3 py-1 overflow-x-auto no-scrollbar"
                 style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
               >
-                {suiteViews.map((view, idx) => {
+                {subImages.map((imgUrl, idx) => {
                   const isSelected = activeThumbIndex === idx;
                   return (
                     <button
-                      key={`view-${idx}`}
+                      key={`sub-${idx}-${imgUrl}`}
                       onClick={() => setActiveThumbIndex(idx)}
                       className={`relative w-14 h-14 sm:w-16 sm:h-16 rounded-xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer bg-white ${
                         isSelected
                           ? "border-[#C9A84C] shadow-md scale-[1.05]"
                           : "border-black/10 opacity-70 hover:opacity-100 hover:border-black/30"
                       }`}
-                      aria-label={`Select ${view.label}`}
+                      aria-label={`View image ${idx + 1} of ${currentDesign.title}`}
                     >
                       <Image
-                        src={currentDesign.imageUrl}
-                        alt={`${currentDesign.title} - ${view.label}`}
+                        src={imgUrl}
+                        alt={`${currentDesign.title} - View ${idx + 1}`}
                         fill
-                        className={`object-cover transition-transform duration-300 ${view.transform}`}
+                        className="object-cover transition-transform duration-300"
                         sizes="70px"
                       />
                     </button>
@@ -204,7 +207,11 @@ export default function DesignDetailModal({
                         1. Size
                       </span>
                       <p className="text-xs sm:text-sm text-[#4A4A4A] leading-relaxed mt-0.5">
-                        Card: <strong className="text-[#1A1A1A] font-semibold">5" × 7"</strong> (127 × 178 mm) · Envelope: <strong className="text-[#1A1A1A] font-semibold">5.25" × 7.25"</strong> (Custom die-cut sizes available upon request).
+                        {(currentDesign as GalleryImage & { sizeSpec?: string }).sizeSpec || (
+                          <>
+                            Card: <strong className="text-[#1A1A1A] font-semibold">5&quot; × 7&quot;</strong> (127 × 178 mm) · Envelope: <strong className="text-[#1A1A1A] font-semibold">5.25&quot; × 7.25&quot;</strong> (Custom die-cut sizes available upon request).
+                          </>
+                        )}
                       </p>
                     </div>
                   </div>
@@ -221,7 +228,8 @@ export default function DesignDetailModal({
                         2. Include
                       </span>
                       <p className="text-xs sm:text-sm text-[#4A4A4A] leading-relaxed mt-0.5">
-                        Outer Luxury Foil Envelope, Main Invitation Card, Event/RSVP Insert, & Custom Embossed Wax Seal Medallion.
+                        {(currentDesign as GalleryImage & { includeSpec?: string }).includeSpec ||
+                          "Outer Luxury Foil Envelope, Main Invitation Card, Event/RSVP Insert, & Custom Embossed Wax Seal Medallion."}
                       </p>
                     </div>
                   </div>
@@ -238,7 +246,11 @@ export default function DesignDetailModal({
                         3. MOQ (Minimum Order Quantity)
                       </span>
                       <p className="text-xs sm:text-sm text-[#4A4A4A] leading-relaxed mt-0.5">
-                        <strong className="text-[#1A1A1A] font-semibold">50 Pieces</strong> minimum order for custom hot-foil stamping & bespoke calligraphy.
+                        {(currentDesign as GalleryImage & { moqSpec?: string }).moqSpec || (
+                          <>
+                            <strong className="text-[#1A1A1A] font-semibold">50 Pieces</strong> minimum order for custom hot-foil stamping & bespoke calligraphy.
+                          </>
+                        )}
                       </p>
                     </div>
                   </div>

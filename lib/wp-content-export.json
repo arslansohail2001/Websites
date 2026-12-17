@@ -1,0 +1,2731 @@
+{
+  "exportedAt": "2026-12-17T08:04:37.542Z",
+  "counts": {
+    "attachments": 445,
+    "downloaded": 445,
+    "skipped": 0,
+    "failed": 0,
+    "pages": 2,
+    "posts": 1,
+    "templates": 2
+  },
+  "attachments": [
+    {
+      "id": "482",
+      "title": "Untitled-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1.png",
+      "localPath": "/images/wp/2025/01/Untitled-1.png"
+    },
+    {
+      "id": "559",
+      "title": "Screenshot 2025-01-13 at 11.56.15 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.56.15 PM.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.56.15 PM.png"
+    },
+    {
+      "id": "560",
+      "title": "Screenshot 2025-01-13 at 11.56.25 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.56.25 PM.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.56.25 PM.png"
+    },
+    {
+      "id": "561",
+      "title": "Screenshot 2025-01-13 at 11.55.44 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.55.44 PM.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.55.44 PM.png"
+    },
+    {
+      "id": "562",
+      "title": "Screenshot 2025-01-13 at 11.55.52 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.55.52 PM.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.55.52 PM.png"
+    },
+    {
+      "id": "563",
+      "title": "Screenshot 2025-01-13 at 11.56.03 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.56.03 PM.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.56.03 PM.png"
+    },
+    {
+      "id": "564",
+      "title": "Screenshot 2025-01-13 at 11.56.15 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.56.15 PM-1.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.56.15 PM-1.png"
+    },
+    {
+      "id": "565",
+      "title": "Screenshot 2025-01-13 at 11.56.25 PM",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Screenshot-2025-01-13-at-11.56.25 PM-1.png",
+      "localPath": "/images/wp/2025/01/Screenshot-2025-01-13-at-11.56.25 PM-1.png"
+    },
+    {
+      "id": "574",
+      "title": "Samples-Icons",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Samples-Icons.png",
+      "localPath": "/images/wp/2025/01/Samples-Icons.png"
+    },
+    {
+      "id": "575",
+      "title": "design-custom",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/design-custom.png",
+      "localPath": "/images/wp/2025/01/design-custom.png"
+    },
+    {
+      "id": "576",
+      "title": "Delivery",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/Delivery.png",
+      "localPath": "/images/wp/2025/01/Delivery.png"
+    },
+    {
+      "id": "712",
+      "title": "banner",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/banner.jpg",
+      "localPath": "/images/wp/2025/01/banner.jpg"
+    },
+    {
+      "id": "812",
+      "title": "banner",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/banner-1.jpg",
+      "localPath": "/images/wp/2025/01/banner-1.jpg"
+    },
+    {
+      "id": "822",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/1.jpg",
+      "localPath": "/images/wp/2025/01/1.jpg"
+    },
+    {
+      "id": "823",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/2.jpg",
+      "localPath": "/images/wp/2025/01/2.jpg"
+    },
+    {
+      "id": "824",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/3.jpg",
+      "localPath": "/images/wp/2025/01/3.jpg"
+    },
+    {
+      "id": "825",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/4.jpg",
+      "localPath": "/images/wp/2025/01/4.jpg"
+    },
+    {
+      "id": "826",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/5.jpg",
+      "localPath": "/images/wp/2025/01/5.jpg"
+    },
+    {
+      "id": "827",
+      "title": "6",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/6.jpg",
+      "localPath": "/images/wp/2025/01/6.jpg"
+    },
+    {
+      "id": "828",
+      "title": "7",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/7.jpg",
+      "localPath": "/images/wp/2025/01/7.jpg"
+    },
+    {
+      "id": "829",
+      "title": "8",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/8.jpg",
+      "localPath": "/images/wp/2025/01/8.jpg"
+    },
+    {
+      "id": "830",
+      "title": "9",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/9.jpg",
+      "localPath": "/images/wp/2025/01/9.jpg"
+    },
+    {
+      "id": "831",
+      "title": "10",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/10.jpg",
+      "localPath": "/images/wp/2025/01/10.jpg"
+    },
+    {
+      "id": "832",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/11.jpg",
+      "localPath": "/images/wp/2025/01/11.jpg"
+    },
+    {
+      "id": "833",
+      "title": "12",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/12.jpg",
+      "localPath": "/images/wp/2025/01/12.jpg"
+    },
+    {
+      "id": "834",
+      "title": "13",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/13.jpg",
+      "localPath": "/images/wp/2025/01/13.jpg"
+    },
+    {
+      "id": "835",
+      "title": "14",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/14.jpg",
+      "localPath": "/images/wp/2025/01/14.jpg"
+    },
+    {
+      "id": "836",
+      "title": "15",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/15.jpg",
+      "localPath": "/images/wp/2025/01/15.jpg"
+    },
+    {
+      "id": "837",
+      "title": "16",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/16.jpg",
+      "localPath": "/images/wp/2025/01/16.jpg"
+    },
+    {
+      "id": "838",
+      "title": "17",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/17.jpg",
+      "localPath": "/images/wp/2025/01/17.jpg"
+    },
+    {
+      "id": "839",
+      "title": "18",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/18.jpg",
+      "localPath": "/images/wp/2025/01/18.jpg"
+    },
+    {
+      "id": "840",
+      "title": "19",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/19.jpg",
+      "localPath": "/images/wp/2025/01/19.jpg"
+    },
+    {
+      "id": "841",
+      "title": "20",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/20.jpg",
+      "localPath": "/images/wp/2025/01/20.jpg"
+    },
+    {
+      "id": "842",
+      "title": "21",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/21.jpg",
+      "localPath": "/images/wp/2025/01/21.jpg"
+    },
+    {
+      "id": "843",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/22.jpg",
+      "localPath": "/images/wp/2025/01/22.jpg"
+    },
+    {
+      "id": "844",
+      "title": "23",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/23.jpg",
+      "localPath": "/images/wp/2025/01/23.jpg"
+    },
+    {
+      "id": "845",
+      "title": "24",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/24.jpg",
+      "localPath": "/images/wp/2025/01/24.jpg"
+    },
+    {
+      "id": "846",
+      "title": "25",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/25.jpg",
+      "localPath": "/images/wp/2025/01/25.jpg"
+    },
+    {
+      "id": "847",
+      "title": "26",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/26.jpg",
+      "localPath": "/images/wp/2025/01/26.jpg"
+    },
+    {
+      "id": "848",
+      "title": "27",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/27.jpg",
+      "localPath": "/images/wp/2025/01/27.jpg"
+    },
+    {
+      "id": "849",
+      "title": "28",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/28.jpg",
+      "localPath": "/images/wp/2025/01/28.jpg"
+    },
+    {
+      "id": "850",
+      "title": "29",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/29.jpg",
+      "localPath": "/images/wp/2025/01/29.jpg"
+    },
+    {
+      "id": "851",
+      "title": "30",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/30.jpg",
+      "localPath": "/images/wp/2025/01/30.jpg"
+    },
+    {
+      "id": "852",
+      "title": "31",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/31.jpg",
+      "localPath": "/images/wp/2025/01/31.jpg"
+    },
+    {
+      "id": "853",
+      "title": "32",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/32.jpg",
+      "localPath": "/images/wp/2025/01/32.jpg"
+    },
+    {
+      "id": "854",
+      "title": "33",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/33.jpg",
+      "localPath": "/images/wp/2025/01/33.jpg"
+    },
+    {
+      "id": "855",
+      "title": "34",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/34.jpg",
+      "localPath": "/images/wp/2025/01/34.jpg"
+    },
+    {
+      "id": "856",
+      "title": "35",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/35.jpg",
+      "localPath": "/images/wp/2025/01/35.jpg"
+    },
+    {
+      "id": "857",
+      "title": "36",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/36.jpg",
+      "localPath": "/images/wp/2025/01/36.jpg"
+    },
+    {
+      "id": "858",
+      "title": "37",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/37.jpg",
+      "localPath": "/images/wp/2025/01/37.jpg"
+    },
+    {
+      "id": "859",
+      "title": "38",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/38.jpg",
+      "localPath": "/images/wp/2025/01/38.jpg"
+    },
+    {
+      "id": "860",
+      "title": "39",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/39-e1737533441878.jpg",
+      "localPath": "/images/wp/2025/01/39-e1737533441878.jpg"
+    },
+    {
+      "id": "861",
+      "title": "40",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/40.jpg",
+      "localPath": "/images/wp/2025/01/40.jpg"
+    },
+    {
+      "id": "862",
+      "title": "41",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/41.jpg",
+      "localPath": "/images/wp/2025/01/41.jpg"
+    },
+    {
+      "id": "863",
+      "title": "42",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/42.jpg",
+      "localPath": "/images/wp/2025/01/42.jpg"
+    },
+    {
+      "id": "864",
+      "title": "43",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/43.jpg",
+      "localPath": "/images/wp/2025/01/43.jpg"
+    },
+    {
+      "id": "865",
+      "title": "44",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/44.jpg",
+      "localPath": "/images/wp/2025/01/44.jpg"
+    },
+    {
+      "id": "866",
+      "title": "45",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/45.jpg",
+      "localPath": "/images/wp/2025/01/45.jpg"
+    },
+    {
+      "id": "867",
+      "title": "46",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/46.jpg",
+      "localPath": "/images/wp/2025/01/46.jpg"
+    },
+    {
+      "id": "868",
+      "title": "47",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/47.jpg",
+      "localPath": "/images/wp/2025/01/47.jpg"
+    },
+    {
+      "id": "869",
+      "title": "48",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/48.jpg",
+      "localPath": "/images/wp/2025/01/48.jpg"
+    },
+    {
+      "id": "870",
+      "title": "49",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/49.jpg",
+      "localPath": "/images/wp/2025/01/49.jpg"
+    },
+    {
+      "id": "871",
+      "title": "50",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/50.jpg",
+      "localPath": "/images/wp/2025/01/50.jpg"
+    },
+    {
+      "id": "872",
+      "title": "51",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/51.jpg",
+      "localPath": "/images/wp/2025/01/51.jpg"
+    },
+    {
+      "id": "873",
+      "title": "52",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/52.jpg",
+      "localPath": "/images/wp/2025/01/52.jpg"
+    },
+    {
+      "id": "874",
+      "title": "53",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/53.jpg",
+      "localPath": "/images/wp/2025/01/53.jpg"
+    },
+    {
+      "id": "875",
+      "title": "54",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/54.jpg",
+      "localPath": "/images/wp/2025/01/54.jpg"
+    },
+    {
+      "id": "876",
+      "title": "55",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/55.jpg",
+      "localPath": "/images/wp/2025/01/55.jpg"
+    },
+    {
+      "id": "877",
+      "title": "56",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/56.jpg",
+      "localPath": "/images/wp/2025/01/56.jpg"
+    },
+    {
+      "id": "878",
+      "title": "57",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/57.jpg",
+      "localPath": "/images/wp/2025/01/57.jpg"
+    },
+    {
+      "id": "879",
+      "title": "58",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/58.jpg",
+      "localPath": "/images/wp/2025/01/58.jpg"
+    },
+    {
+      "id": "880",
+      "title": "59",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/59.jpg",
+      "localPath": "/images/wp/2025/01/59.jpg"
+    },
+    {
+      "id": "881",
+      "title": "60",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/60.jpg",
+      "localPath": "/images/wp/2025/01/60.jpg"
+    },
+    {
+      "id": "882",
+      "title": "61",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/61.jpg",
+      "localPath": "/images/wp/2025/01/61.jpg"
+    },
+    {
+      "id": "883",
+      "title": "62",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/62.jpg",
+      "localPath": "/images/wp/2025/01/62.jpg"
+    },
+    {
+      "id": "884",
+      "title": "63",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/63.jpg",
+      "localPath": "/images/wp/2025/01/63.jpg"
+    },
+    {
+      "id": "885",
+      "title": "64",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/64.jpg",
+      "localPath": "/images/wp/2025/01/64.jpg"
+    },
+    {
+      "id": "886",
+      "title": "65",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/65.jpg",
+      "localPath": "/images/wp/2025/01/65.jpg"
+    },
+    {
+      "id": "887",
+      "title": "66",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/66.jpg",
+      "localPath": "/images/wp/2025/01/66.jpg"
+    },
+    {
+      "id": "888",
+      "title": "67",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/67.jpg",
+      "localPath": "/images/wp/2025/01/67.jpg"
+    },
+    {
+      "id": "889",
+      "title": "68",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/68.jpg",
+      "localPath": "/images/wp/2025/01/68.jpg"
+    },
+    {
+      "id": "890",
+      "title": "69",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/69.jpg",
+      "localPath": "/images/wp/2025/01/69.jpg"
+    },
+    {
+      "id": "891",
+      "title": "70",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/70.jpg",
+      "localPath": "/images/wp/2025/01/70.jpg"
+    },
+    {
+      "id": "892",
+      "title": "71",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/71.jpg",
+      "localPath": "/images/wp/2025/01/71.jpg"
+    },
+    {
+      "id": "893",
+      "title": "72",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/72.jpg",
+      "localPath": "/images/wp/2025/01/72.jpg"
+    },
+    {
+      "id": "894",
+      "title": "73",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/73.jpg",
+      "localPath": "/images/wp/2025/01/73.jpg"
+    },
+    {
+      "id": "895",
+      "title": "74",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/74.jpg",
+      "localPath": "/images/wp/2025/01/74.jpg"
+    },
+    {
+      "id": "896",
+      "title": "75",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/75.jpg",
+      "localPath": "/images/wp/2025/01/75.jpg"
+    },
+    {
+      "id": "897",
+      "title": "76",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/76.jpg",
+      "localPath": "/images/wp/2025/01/76.jpg"
+    },
+    {
+      "id": "929",
+      "title": "logo-100",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/logo-100.jpg",
+      "localPath": "/images/wp/2025/01/logo-100.jpg"
+    },
+    {
+      "id": "1425",
+      "title": "logo",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/logo.png",
+      "localPath": "/images/wp/2025/02/logo.png"
+    },
+    {
+      "id": "1475",
+      "title": "baroqueinvite",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/72645752_714052505728749_1219320603786346496_n-1.jpg",
+      "localPath": "/images/wp/2025/02/72645752_714052505728749_1219320603786346496_n-1.jpg"
+    },
+    {
+      "id": "1495",
+      "title": "Main-Banner-Sliders-desk",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/Main-Banner-Sliders-desk.jpg",
+      "localPath": "/images/wp/2025/02/Main-Banner-Sliders-desk.jpg"
+    },
+    {
+      "id": "1499",
+      "title": "Main-Banner-Sliders-mob",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/Main-Banner-Sliders-mob.jpg",
+      "localPath": "/images/wp/2025/02/Main-Banner-Sliders-mob.jpg"
+    },
+    {
+      "id": "1524",
+      "title": "Delivery",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery.png",
+      "localPath": "/images/wp/2025/02/Delivery.png"
+    },
+    {
+      "id": "1525",
+      "title": "Designers",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/Designers.png",
+      "localPath": "/images/wp/2025/02/Designers.png"
+    },
+    {
+      "id": "1527",
+      "title": "sample",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/sample.png",
+      "localPath": "/images/wp/2025/02/sample.png"
+    },
+    {
+      "id": "1557",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1.jpg",
+      "localPath": "/images/wp/2025/02/1.jpg"
+    },
+    {
+      "id": "1558",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2.jpg",
+      "localPath": "/images/wp/2025/02/2.jpg"
+    },
+    {
+      "id": "1559",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11.jpg",
+      "localPath": "/images/wp/2025/02/11.jpg"
+    },
+    {
+      "id": "1560",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/22.jpg",
+      "localPath": "/images/wp/2025/02/22.jpg"
+    },
+    {
+      "id": "1561",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-1.jpg",
+      "localPath": "/images/wp/2025/02/1-1.jpg"
+    },
+    {
+      "id": "1562",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-1.jpg",
+      "localPath": "/images/wp/2025/02/2-1.jpg"
+    },
+    {
+      "id": "1563",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3.jpg",
+      "localPath": "/images/wp/2025/02/3.jpg"
+    },
+    {
+      "id": "1564",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4.jpg",
+      "localPath": "/images/wp/2025/02/4.jpg"
+    },
+    {
+      "id": "1565",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5.jpg",
+      "localPath": "/images/wp/2025/02/5.jpg"
+    },
+    {
+      "id": "1566",
+      "title": "6",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6.jpg",
+      "localPath": "/images/wp/2025/02/6.jpg"
+    },
+    {
+      "id": "1567",
+      "title": "7",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7.jpg",
+      "localPath": "/images/wp/2025/02/7.jpg"
+    },
+    {
+      "id": "1568",
+      "title": "8",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8.jpg",
+      "localPath": "/images/wp/2025/02/8.jpg"
+    },
+    {
+      "id": "1569",
+      "title": "9",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/9.jpg",
+      "localPath": "/images/wp/2025/02/9.jpg"
+    },
+    {
+      "id": "1570",
+      "title": "10",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/10.jpg",
+      "localPath": "/images/wp/2025/02/10.jpg"
+    },
+    {
+      "id": "1571",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-1.jpg",
+      "localPath": "/images/wp/2025/02/11-1.jpg"
+    },
+    {
+      "id": "1572",
+      "title": "12",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/12.jpg",
+      "localPath": "/images/wp/2025/02/12.jpg"
+    },
+    {
+      "id": "1573",
+      "title": "12a",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/12a.jpg",
+      "localPath": "/images/wp/2025/02/12a.jpg"
+    },
+    {
+      "id": "1574",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-2.jpg",
+      "localPath": "/images/wp/2025/02/1-2.jpg"
+    },
+    {
+      "id": "1575",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-2.jpg",
+      "localPath": "/images/wp/2025/02/2-2.jpg"
+    },
+    {
+      "id": "1576",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-1.jpg",
+      "localPath": "/images/wp/2025/02/3-1.jpg"
+    },
+    {
+      "id": "1577",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-1.jpg",
+      "localPath": "/images/wp/2025/02/4-1.jpg"
+    },
+    {
+      "id": "1578",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5-1.jpg",
+      "localPath": "/images/wp/2025/02/5-1.jpg"
+    },
+    {
+      "id": "1579",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-2.jpg",
+      "localPath": "/images/wp/2025/02/11-2.jpg"
+    },
+    {
+      "id": "1580",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/22-1.jpg",
+      "localPath": "/images/wp/2025/02/22-1.jpg"
+    },
+    {
+      "id": "1581",
+      "title": "33",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/33.jpg",
+      "localPath": "/images/wp/2025/02/33.jpg"
+    },
+    {
+      "id": "1582",
+      "title": "44",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/44.jpg",
+      "localPath": "/images/wp/2025/02/44.jpg"
+    },
+    {
+      "id": "1583",
+      "title": "55",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/55.jpg",
+      "localPath": "/images/wp/2025/02/55.jpg"
+    },
+    {
+      "id": "1584",
+      "title": "A1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/A1.jpg",
+      "localPath": "/images/wp/2025/02/A1.jpg"
+    },
+    {
+      "id": "1585",
+      "title": "A2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/A2.jpg",
+      "localPath": "/images/wp/2025/02/A2.jpg"
+    },
+    {
+      "id": "1586",
+      "title": "B1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/B1.jpg",
+      "localPath": "/images/wp/2025/02/B1.jpg"
+    },
+    {
+      "id": "1587",
+      "title": "B2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/B2.jpg",
+      "localPath": "/images/wp/2025/02/B2.jpg"
+    },
+    {
+      "id": "1588",
+      "title": "C1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/C1.jpg",
+      "localPath": "/images/wp/2025/02/C1.jpg"
+    },
+    {
+      "id": "1589",
+      "title": "C2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/C2.jpg",
+      "localPath": "/images/wp/2025/02/C2.jpg"
+    },
+    {
+      "id": "1590",
+      "title": "D1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/D1.jpg",
+      "localPath": "/images/wp/2025/02/D1.jpg"
+    },
+    {
+      "id": "1591",
+      "title": "d2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/d2.jpg",
+      "localPath": "/images/wp/2025/02/d2.jpg"
+    },
+    {
+      "id": "1592",
+      "title": "e1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/e1.jpg",
+      "localPath": "/images/wp/2025/02/e1.jpg"
+    },
+    {
+      "id": "1593",
+      "title": "e2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/e2.jpg",
+      "localPath": "/images/wp/2025/02/e2.jpg"
+    },
+    {
+      "id": "1594",
+      "title": "f1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/f1.jpg",
+      "localPath": "/images/wp/2025/02/f1.jpg"
+    },
+    {
+      "id": "1595",
+      "title": "f2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/f2.jpg",
+      "localPath": "/images/wp/2025/02/f2.jpg"
+    },
+    {
+      "id": "1596",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-3.jpg",
+      "localPath": "/images/wp/2025/02/1-3.jpg"
+    },
+    {
+      "id": "1597",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-3.jpg",
+      "localPath": "/images/wp/2025/02/2-3.jpg"
+    },
+    {
+      "id": "1598",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-2.jpg",
+      "localPath": "/images/wp/2025/02/3-2.jpg"
+    },
+    {
+      "id": "1599",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-2.jpg",
+      "localPath": "/images/wp/2025/02/4-2.jpg"
+    },
+    {
+      "id": "1600",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5-2.jpg",
+      "localPath": "/images/wp/2025/02/5-2.jpg"
+    },
+    {
+      "id": "1601",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/22-2.jpg",
+      "localPath": "/images/wp/2025/02/22-2.jpg"
+    },
+    {
+      "id": "1602",
+      "title": "33",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/33-1.jpg",
+      "localPath": "/images/wp/2025/02/33-1.jpg"
+    },
+    {
+      "id": "1603",
+      "title": "44",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/44-1.jpg",
+      "localPath": "/images/wp/2025/02/44-1.jpg"
+    },
+    {
+      "id": "1604",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-4.jpg",
+      "localPath": "/images/wp/2025/02/1-4.jpg"
+    },
+    {
+      "id": "1605",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-4.jpg",
+      "localPath": "/images/wp/2025/02/2-4.jpg"
+    },
+    {
+      "id": "1606",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-3.jpg",
+      "localPath": "/images/wp/2025/02/11-3.jpg"
+    },
+    {
+      "id": "1607",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/22-3.jpg",
+      "localPath": "/images/wp/2025/02/22-3.jpg"
+    },
+    {
+      "id": "1633",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-5.jpg",
+      "localPath": "/images/wp/2025/02/1-5.jpg"
+    },
+    {
+      "id": "1634",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-5.jpg",
+      "localPath": "/images/wp/2025/02/2-5.jpg"
+    },
+    {
+      "id": "1635",
+      "title": "2A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2A.jpg",
+      "localPath": "/images/wp/2025/02/2A.jpg"
+    },
+    {
+      "id": "1636",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-3.jpg",
+      "localPath": "/images/wp/2025/02/3-3.jpg"
+    },
+    {
+      "id": "1637",
+      "title": "3A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3A.jpg",
+      "localPath": "/images/wp/2025/02/3A.jpg"
+    },
+    {
+      "id": "1638",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-3.jpg",
+      "localPath": "/images/wp/2025/02/4-3.jpg"
+    },
+    {
+      "id": "1639",
+      "title": "4A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4A.jpg",
+      "localPath": "/images/wp/2025/02/4A.jpg"
+    },
+    {
+      "id": "1640",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5-3.jpg",
+      "localPath": "/images/wp/2025/02/5-3.jpg"
+    },
+    {
+      "id": "1641",
+      "title": "5A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5A.jpg",
+      "localPath": "/images/wp/2025/02/5A.jpg"
+    },
+    {
+      "id": "1642",
+      "title": "6",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6-1.jpg",
+      "localPath": "/images/wp/2025/02/6-1.jpg"
+    },
+    {
+      "id": "1643",
+      "title": "6A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6A.jpg",
+      "localPath": "/images/wp/2025/02/6A.jpg"
+    },
+    {
+      "id": "1644",
+      "title": "7",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7-1.jpg",
+      "localPath": "/images/wp/2025/02/7-1.jpg"
+    },
+    {
+      "id": "1645",
+      "title": "7A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7A.jpg",
+      "localPath": "/images/wp/2025/02/7A.jpg"
+    },
+    {
+      "id": "1646",
+      "title": "8",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8-1.jpg",
+      "localPath": "/images/wp/2025/02/8-1.jpg"
+    },
+    {
+      "id": "1647",
+      "title": "8A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8A.jpg",
+      "localPath": "/images/wp/2025/02/8A.jpg"
+    },
+    {
+      "id": "1648",
+      "title": "9",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/9-1.jpg",
+      "localPath": "/images/wp/2025/02/9-1.jpg"
+    },
+    {
+      "id": "1649",
+      "title": "9A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/9A.jpg",
+      "localPath": "/images/wp/2025/02/9A.jpg"
+    },
+    {
+      "id": "1650",
+      "title": "10",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/10-1.jpg",
+      "localPath": "/images/wp/2025/02/10-1.jpg"
+    },
+    {
+      "id": "1651",
+      "title": "10A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/10A.jpg",
+      "localPath": "/images/wp/2025/02/10A.jpg"
+    },
+    {
+      "id": "1652",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-6.jpg",
+      "localPath": "/images/wp/2025/02/1-6.jpg"
+    },
+    {
+      "id": "1653",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-6.jpg",
+      "localPath": "/images/wp/2025/02/2-6.jpg"
+    },
+    {
+      "id": "1654",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-4.jpg",
+      "localPath": "/images/wp/2025/02/3-4.jpg"
+    },
+    {
+      "id": "1655",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-4.jpg",
+      "localPath": "/images/wp/2025/02/4-4.jpg"
+    },
+    {
+      "id": "1656",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-4.jpg",
+      "localPath": "/images/wp/2025/02/11-4.jpg"
+    },
+    {
+      "id": "1657",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/22-4.jpg",
+      "localPath": "/images/wp/2025/02/22-4.jpg"
+    },
+    {
+      "id": "1658",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-7.jpg",
+      "localPath": "/images/wp/2025/02/1-7.jpg"
+    },
+    {
+      "id": "1659",
+      "title": "1A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1A.jpg",
+      "localPath": "/images/wp/2025/02/1A.jpg"
+    },
+    {
+      "id": "1660",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-7.jpg",
+      "localPath": "/images/wp/2025/02/2-7.jpg"
+    },
+    {
+      "id": "1661",
+      "title": "2A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2A-1.jpg",
+      "localPath": "/images/wp/2025/02/2A-1.jpg"
+    },
+    {
+      "id": "1662",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-5.jpg",
+      "localPath": "/images/wp/2025/02/3-5.jpg"
+    },
+    {
+      "id": "1663",
+      "title": "3A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3A-1.jpg",
+      "localPath": "/images/wp/2025/02/3A-1.jpg"
+    },
+    {
+      "id": "1664",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-5.jpg",
+      "localPath": "/images/wp/2025/02/4-5.jpg"
+    },
+    {
+      "id": "1665",
+      "title": "4A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4A-1.jpg",
+      "localPath": "/images/wp/2025/02/4A-1.jpg"
+    },
+    {
+      "id": "1666",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5-4.jpg",
+      "localPath": "/images/wp/2025/02/5-4.jpg"
+    },
+    {
+      "id": "1667",
+      "title": "5A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5A-1.jpg",
+      "localPath": "/images/wp/2025/02/5A-1.jpg"
+    },
+    {
+      "id": "1668",
+      "title": "6",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6-2.jpg",
+      "localPath": "/images/wp/2025/02/6-2.jpg"
+    },
+    {
+      "id": "1669",
+      "title": "6A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6A-1.jpg",
+      "localPath": "/images/wp/2025/02/6A-1.jpg"
+    },
+    {
+      "id": "1670",
+      "title": "7",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7-2.jpg",
+      "localPath": "/images/wp/2025/02/7-2.jpg"
+    },
+    {
+      "id": "1671",
+      "title": "7A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7A-1.jpg",
+      "localPath": "/images/wp/2025/02/7A-1.jpg"
+    },
+    {
+      "id": "1672",
+      "title": "8",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8-2.jpg",
+      "localPath": "/images/wp/2025/02/8-2.jpg"
+    },
+    {
+      "id": "1673",
+      "title": "8A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8A-1.jpg",
+      "localPath": "/images/wp/2025/02/8A-1.jpg"
+    },
+    {
+      "id": "1674",
+      "title": "9",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/9-2.jpg",
+      "localPath": "/images/wp/2025/02/9-2.jpg"
+    },
+    {
+      "id": "1675",
+      "title": "9A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/9A-1.jpg",
+      "localPath": "/images/wp/2025/02/9A-1.jpg"
+    },
+    {
+      "id": "1676",
+      "title": "10",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/10-2.jpg",
+      "localPath": "/images/wp/2025/02/10-2.jpg"
+    },
+    {
+      "id": "1677",
+      "title": "10A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/10A-1.jpg",
+      "localPath": "/images/wp/2025/02/10A-1.jpg"
+    },
+    {
+      "id": "1678",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-5.jpg",
+      "localPath": "/images/wp/2025/02/11-5.jpg"
+    },
+    {
+      "id": "1679",
+      "title": "11A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11A.jpg",
+      "localPath": "/images/wp/2025/02/11A.jpg"
+    },
+    {
+      "id": "1680",
+      "title": "12",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/12-1.jpg",
+      "localPath": "/images/wp/2025/02/12-1.jpg"
+    },
+    {
+      "id": "1681",
+      "title": "13",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/13.jpg",
+      "localPath": "/images/wp/2025/02/13.jpg"
+    },
+    {
+      "id": "1682",
+      "title": "14",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/14.jpg",
+      "localPath": "/images/wp/2025/02/14.jpg"
+    },
+    {
+      "id": "1683",
+      "title": "14a",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/14a.jpg",
+      "localPath": "/images/wp/2025/02/14a.jpg"
+    },
+    {
+      "id": "1684",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-8.jpg",
+      "localPath": "/images/wp/2025/02/1-8.jpg"
+    },
+    {
+      "id": "1685",
+      "title": "1A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1A-1.jpg",
+      "localPath": "/images/wp/2025/02/1A-1.jpg"
+    },
+    {
+      "id": "1686",
+      "title": "2-A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-A.jpg",
+      "localPath": "/images/wp/2025/02/2-A.jpg"
+    },
+    {
+      "id": "1687",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-8.jpg",
+      "localPath": "/images/wp/2025/02/2-8.jpg"
+    },
+    {
+      "id": "1688",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-6.jpg",
+      "localPath": "/images/wp/2025/02/3-6.jpg"
+    },
+    {
+      "id": "1689",
+      "title": "3A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3A-2.jpg",
+      "localPath": "/images/wp/2025/02/3A-2.jpg"
+    },
+    {
+      "id": "1690",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-6.jpg",
+      "localPath": "/images/wp/2025/02/4-6.jpg"
+    },
+    {
+      "id": "1691",
+      "title": "4A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4A-2.jpg",
+      "localPath": "/images/wp/2025/02/4A-2.jpg"
+    },
+    {
+      "id": "1692",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5-5.jpg",
+      "localPath": "/images/wp/2025/02/5-5.jpg"
+    },
+    {
+      "id": "1693",
+      "title": "5A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5A-2.jpg",
+      "localPath": "/images/wp/2025/02/5A-2.jpg"
+    },
+    {
+      "id": "1694",
+      "title": "6",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6-3.jpg",
+      "localPath": "/images/wp/2025/02/6-3.jpg"
+    },
+    {
+      "id": "1695",
+      "title": "6A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6A-2.jpg",
+      "localPath": "/images/wp/2025/02/6A-2.jpg"
+    },
+    {
+      "id": "1696",
+      "title": "7",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7-3.jpg",
+      "localPath": "/images/wp/2025/02/7-3.jpg"
+    },
+    {
+      "id": "1697",
+      "title": "7A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7A-2.jpg",
+      "localPath": "/images/wp/2025/02/7A-2.jpg"
+    },
+    {
+      "id": "1698",
+      "title": "8",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8-3.jpg",
+      "localPath": "/images/wp/2025/02/8-3.jpg"
+    },
+    {
+      "id": "1699",
+      "title": "8A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8A-2.jpg",
+      "localPath": "/images/wp/2025/02/8A-2.jpg"
+    },
+    {
+      "id": "1700",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/1-9.jpg",
+      "localPath": "/images/wp/2025/02/1-9.jpg"
+    },
+    {
+      "id": "1701",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/2-9.jpg",
+      "localPath": "/images/wp/2025/02/2-9.jpg"
+    },
+    {
+      "id": "1702",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/3-7.jpg",
+      "localPath": "/images/wp/2025/02/3-7.jpg"
+    },
+    {
+      "id": "1703",
+      "title": "4",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/4-7.jpg",
+      "localPath": "/images/wp/2025/02/4-7.jpg"
+    },
+    {
+      "id": "1704",
+      "title": "5",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/5-6.jpg",
+      "localPath": "/images/wp/2025/02/5-6.jpg"
+    },
+    {
+      "id": "1705",
+      "title": "6",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/6-4.jpg",
+      "localPath": "/images/wp/2025/02/6-4.jpg"
+    },
+    {
+      "id": "1706",
+      "title": "7",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/7-4.jpg",
+      "localPath": "/images/wp/2025/02/7-4.jpg"
+    },
+    {
+      "id": "1707",
+      "title": "8",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/8-4.jpg",
+      "localPath": "/images/wp/2025/02/8-4.jpg"
+    },
+    {
+      "id": "1708",
+      "title": "9",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/9-3.jpg",
+      "localPath": "/images/wp/2025/02/9-3.jpg"
+    },
+    {
+      "id": "1709",
+      "title": "10",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/10-3.jpg",
+      "localPath": "/images/wp/2025/02/10-3.jpg"
+    },
+    {
+      "id": "1710",
+      "title": "11-A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-A.jpg",
+      "localPath": "/images/wp/2025/02/11-A.jpg"
+    },
+    {
+      "id": "1711",
+      "title": "11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/11-6.jpg",
+      "localPath": "/images/wp/2025/02/11-6.jpg"
+    },
+    {
+      "id": "1712",
+      "title": "12-A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/12-A.jpg",
+      "localPath": "/images/wp/2025/02/12-A.jpg"
+    },
+    {
+      "id": "1713",
+      "title": "12",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/12-2.jpg",
+      "localPath": "/images/wp/2025/02/12-2.jpg"
+    },
+    {
+      "id": "1714",
+      "title": "13-A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/13-A.jpg",
+      "localPath": "/images/wp/2025/02/13-A.jpg"
+    },
+    {
+      "id": "1715",
+      "title": "13",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/13-1.jpg",
+      "localPath": "/images/wp/2025/02/13-1.jpg"
+    },
+    {
+      "id": "1716",
+      "title": "14-A",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/14-A.jpg",
+      "localPath": "/images/wp/2025/02/14-A.jpg"
+    },
+    {
+      "id": "1717",
+      "title": "14",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/14-1.jpg",
+      "localPath": "/images/wp/2025/02/14-1.jpg"
+    },
+    {
+      "id": "1718",
+      "title": "22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/22-5.jpg",
+      "localPath": "/images/wp/2025/02/22-5.jpg"
+    },
+    {
+      "id": "1719",
+      "title": "44",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/44-2.jpg",
+      "localPath": "/images/wp/2025/02/44-2.jpg"
+    },
+    {
+      "id": "1720",
+      "title": "55",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/55-1.jpg",
+      "localPath": "/images/wp/2025/02/55-1.jpg"
+    },
+    {
+      "id": "1721",
+      "title": "66",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/66.jpg",
+      "localPath": "/images/wp/2025/02/66.jpg"
+    },
+    {
+      "id": "1722",
+      "title": "77",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/77.jpg",
+      "localPath": "/images/wp/2025/02/77.jpg"
+    },
+    {
+      "id": "1723",
+      "title": "88",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/88.jpg",
+      "localPath": "/images/wp/2025/02/88.jpg"
+    },
+    {
+      "id": "1724",
+      "title": "99",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/02/99.jpg",
+      "localPath": "/images/wp/2025/02/99.jpg"
+    },
+    {
+      "id": "1799",
+      "title": "1sasas",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/1sasas.jpg",
+      "localPath": "/images/wp/2026/01/1sasas.jpg"
+    },
+    {
+      "id": "1800",
+      "title": "blue-sda",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/blue-sda.jpg",
+      "localPath": "/images/wp/2026/01/blue-sda.jpg"
+    },
+    {
+      "id": "1801",
+      "title": "bt-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/bt-1.jpg",
+      "localPath": "/images/wp/2026/01/bt-1.jpg"
+    },
+    {
+      "id": "1802",
+      "title": "1sasas",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/1sasas-1.jpg",
+      "localPath": "/images/wp/2026/01/1sasas-1.jpg"
+    },
+    {
+      "id": "1803",
+      "title": "b22",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/b22.jpg",
+      "localPath": "/images/wp/2026/01/b22.jpg"
+    },
+    {
+      "id": "1804",
+      "title": "blue-sda",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/blue-sda-1.jpg",
+      "localPath": "/images/wp/2026/01/blue-sda-1.jpg"
+    },
+    {
+      "id": "1805",
+      "title": "bt-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/bt-1-1.jpg",
+      "localPath": "/images/wp/2026/01/bt-1-1.jpg"
+    },
+    {
+      "id": "1806",
+      "title": "bt-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/bt-2.jpg",
+      "localPath": "/images/wp/2026/01/bt-2.jpg"
+    },
+    {
+      "id": "1807",
+      "title": "d-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/d-1.jpg",
+      "localPath": "/images/wp/2026/01/d-1.jpg"
+    },
+    {
+      "id": "1808",
+      "title": "d2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/d2.jpg",
+      "localPath": "/images/wp/2026/01/d2.jpg"
+    },
+    {
+      "id": "1809",
+      "title": "editddd",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/editddd.jpg",
+      "localPath": "/images/wp/2026/01/editddd.jpg"
+    },
+    {
+      "id": "1810",
+      "title": "editddss",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/editddss.jpg",
+      "localPath": "/images/wp/2026/01/editddss.jpg"
+    },
+    {
+      "id": "1811",
+      "title": "g-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/g-1.jpg",
+      "localPath": "/images/wp/2026/01/g-1.jpg"
+    },
+    {
+      "id": "1812",
+      "title": "g2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/g2.jpg",
+      "localPath": "/images/wp/2026/01/g2.jpg"
+    },
+    {
+      "id": "1813",
+      "title": "g3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/g3.jpg",
+      "localPath": "/images/wp/2026/01/g3.jpg"
+    },
+    {
+      "id": "1814",
+      "title": "ms",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/ms.jpg",
+      "localPath": "/images/wp/2026/01/ms.jpg"
+    },
+    {
+      "id": "1815",
+      "title": "1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/1.jpg",
+      "localPath": "/images/wp/2026/01/1.jpg"
+    },
+    {
+      "id": "1816",
+      "title": "2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/2.jpg",
+      "localPath": "/images/wp/2026/01/2.jpg"
+    },
+    {
+      "id": "1817",
+      "title": "3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/3.jpg",
+      "localPath": "/images/wp/2026/01/3.jpg"
+    },
+    {
+      "id": "1818",
+      "title": "3f",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/3f.jpg",
+      "localPath": "/images/wp/2026/01/3f.jpg"
+    },
+    {
+      "id": "1819",
+      "title": "asasas",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/asasas.jpg",
+      "localPath": "/images/wp/2026/01/asasas.jpg"
+    },
+    {
+      "id": "1820",
+      "title": "b-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/b-1.jpg",
+      "localPath": "/images/wp/2026/01/b-1.jpg"
+    },
+    {
+      "id": "1821",
+      "title": "b-f-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/b-f-1.jpg",
+      "localPath": "/images/wp/2026/01/b-f-1.jpg"
+    },
+    {
+      "id": "1822",
+      "title": "b2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/b2.jpg",
+      "localPath": "/images/wp/2026/01/b2.jpg"
+    },
+    {
+      "id": "1823",
+      "title": "b11",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/b11.jpg",
+      "localPath": "/images/wp/2026/01/b11.jpg"
+    },
+    {
+      "id": "1824",
+      "title": "bb1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/bb1.jpg",
+      "localPath": "/images/wp/2026/01/bb1.jpg"
+    },
+    {
+      "id": "1825",
+      "title": "bb2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/bb2.jpg",
+      "localPath": "/images/wp/2026/01/bb2.jpg"
+    },
+    {
+      "id": "1826",
+      "title": "BIRD-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/BIRD-1.jpg",
+      "localPath": "/images/wp/2026/01/BIRD-1.jpg"
+    },
+    {
+      "id": "1827",
+      "title": "BIRD2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/BIRD2.jpg",
+      "localPath": "/images/wp/2026/01/BIRD2.jpg"
+    },
+    {
+      "id": "1828",
+      "title": "butter-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/butter-1.jpg",
+      "localPath": "/images/wp/2026/01/butter-1.jpg"
+    },
+    {
+      "id": "1829",
+      "title": "butter-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/butter-2.jpg",
+      "localPath": "/images/wp/2026/01/butter-2.jpg"
+    },
+    {
+      "id": "1830",
+      "title": "editdd",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/editdd.jpg",
+      "localPath": "/images/wp/2026/01/editdd.jpg"
+    },
+    {
+      "id": "1831",
+      "title": "FLAP-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/FLAP-2.jpg",
+      "localPath": "/images/wp/2026/01/FLAP-2.jpg"
+    },
+    {
+      "id": "1832",
+      "title": "FLAP3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/FLAP3.jpg",
+      "localPath": "/images/wp/2026/01/FLAP3.jpg"
+    },
+    {
+      "id": "1833",
+      "title": "hr1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/hr1.jpg",
+      "localPath": "/images/wp/2026/01/hr1.jpg"
+    },
+    {
+      "id": "1834",
+      "title": "hr2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/hr2.jpg",
+      "localPath": "/images/wp/2026/01/hr2.jpg"
+    },
+    {
+      "id": "1835",
+      "title": "MAROON-BUTTER-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MAROON-BUTTER-1.jpg",
+      "localPath": "/images/wp/2026/01/MAROON-BUTTER-1.jpg"
+    },
+    {
+      "id": "1836",
+      "title": "MAROON-BUTTER-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MAROON-BUTTER-2.jpg",
+      "localPath": "/images/wp/2026/01/MAROON-BUTTER-2.jpg"
+    },
+    {
+      "id": "1837",
+      "title": "MAROON-BUTTER3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MAROON-BUTTER3.jpg",
+      "localPath": "/images/wp/2026/01/MAROON-BUTTER3.jpg"
+    },
+    {
+      "id": "1838",
+      "title": "MAROON-D-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MAROON-D-1.jpg",
+      "localPath": "/images/wp/2026/01/MAROON-D-1.jpg"
+    },
+    {
+      "id": "1839",
+      "title": "MAROON-D2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MAROON-D2.jpg",
+      "localPath": "/images/wp/2026/01/MAROON-D2.jpg"
+    },
+    {
+      "id": "1840",
+      "title": "more-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/more-1.jpg",
+      "localPath": "/images/wp/2026/01/more-1.jpg"
+    },
+    {
+      "id": "1841",
+      "title": "more-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/more-2.jpg",
+      "localPath": "/images/wp/2026/01/more-2.jpg"
+    },
+    {
+      "id": "1842",
+      "title": "more-3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/more-3.jpg",
+      "localPath": "/images/wp/2026/01/more-3.jpg"
+    },
+    {
+      "id": "1843",
+      "title": "MR-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MR-1.jpg",
+      "localPath": "/images/wp/2026/01/MR-1.jpg"
+    },
+    {
+      "id": "1844",
+      "title": "MR-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/MR-2.jpg",
+      "localPath": "/images/wp/2026/01/MR-2.jpg"
+    },
+    {
+      "id": "1845",
+      "title": "p-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/p-1.jpg",
+      "localPath": "/images/wp/2026/01/p-1.jpg"
+    },
+    {
+      "id": "1846",
+      "title": "p2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/p2.jpg",
+      "localPath": "/images/wp/2026/01/p2.jpg"
+    },
+    {
+      "id": "1847",
+      "title": "sh-1.jpgddd",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/sh-1.jpgddd.jpg",
+      "localPath": "/images/wp/2026/01/sh-1.jpgddd.jpg"
+    },
+    {
+      "id": "1848",
+      "title": "sh-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/sh-2.jpg",
+      "localPath": "/images/wp/2026/01/sh-2.jpg"
+    },
+    {
+      "id": "1849",
+      "title": "sh-3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/sh-3.jpg",
+      "localPath": "/images/wp/2026/01/sh-3.jpg"
+    },
+    {
+      "id": "1850",
+      "title": "tri-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/tri-1.jpg",
+      "localPath": "/images/wp/2026/01/tri-1.jpg"
+    },
+    {
+      "id": "1851",
+      "title": "tri-3",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/tri-3.jpg",
+      "localPath": "/images/wp/2026/01/tri-3.jpg"
+    },
+    {
+      "id": "1852",
+      "title": "sh-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/sh-1.jpg",
+      "localPath": "/images/wp/2026/01/sh-1.jpg"
+    },
+    {
+      "id": "1862",
+      "title": "web-banner",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/web-banner.jpg",
+      "localPath": "/images/wp/2026/01/web-banner.jpg"
+    },
+    {
+      "id": "1866",
+      "title": "pr1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/pr1.jpg",
+      "localPath": "/images/wp/2026/01/pr1.jpg"
+    },
+    {
+      "id": "1867",
+      "title": "pr2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/pr2.jpg",
+      "localPath": "/images/wp/2026/01/pr2.jpg"
+    },
+    {
+      "id": "1868",
+      "title": "r-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/r-1.jpg",
+      "localPath": "/images/wp/2026/01/r-1.jpg"
+    },
+    {
+      "id": "1869",
+      "title": "r2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/r2.jpg",
+      "localPath": "/images/wp/2026/01/r2.jpg"
+    },
+    {
+      "id": "1870",
+      "title": "rr1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/rr1.jpg",
+      "localPath": "/images/wp/2026/01/rr1.jpg"
+    },
+    {
+      "id": "1454",
+      "title": "475457709_1047489810728831_3616145749756832612_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475457709_1047489810728831_3616145749756832612_n.jpg",
+      "localPath": "/images/wp/2025/01/475457709_1047489810728831_3616145749756832612_n.jpg"
+    },
+    {
+      "id": "1455",
+      "title": "476237494_786426620366755_9058828038020706281_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476237494_786426620366755_9058828038020706281_n.jpg",
+      "localPath": "/images/wp/2025/01/476237494_786426620366755_9058828038020706281_n.jpg"
+    },
+    {
+      "id": "1456",
+      "title": "475783600_1047488214062324_3862194519962676796_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475783600_1047488214062324_3862194519962676796_n.jpg",
+      "localPath": "/images/wp/2025/01/475783600_1047488214062324_3862194519962676796_n.jpg"
+    },
+    {
+      "id": "1457",
+      "title": "475888060_1047487334062412_6493903497331270160_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475888060_1047487334062412_6493903497331270160_n.jpg",
+      "localPath": "/images/wp/2025/01/475888060_1047487334062412_6493903497331270160_n.jpg"
+    },
+    {
+      "id": "1458",
+      "title": "475464985_1047487130729099_8901224932649249163_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475464985_1047487130729099_8901224932649249163_n.jpg",
+      "localPath": "/images/wp/2025/01/475464985_1047487130729099_8901224932649249163_n.jpg"
+    },
+    {
+      "id": "1459",
+      "title": "475464985_1047487130729099_8901224932649249163_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475464985_1047487130729099_8901224932649249163_n-1.jpg",
+      "localPath": "/images/wp/2025/01/475464985_1047487130729099_8901224932649249163_n-1.jpg"
+    },
+    {
+      "id": "1460",
+      "title": "475949821_1047486574062488_2729338616845781453_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475949821_1047486574062488_2729338616845781453_n.jpg",
+      "localPath": "/images/wp/2025/01/475949821_1047486574062488_2729338616845781453_n.jpg"
+    },
+    {
+      "id": "1461",
+      "title": "475949821_1047486574062488_2729338616845781453_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475949821_1047486574062488_2729338616845781453_n-1.jpg",
+      "localPath": "/images/wp/2025/01/475949821_1047486574062488_2729338616845781453_n-1.jpg"
+    },
+    {
+      "id": "1462",
+      "title": "475457719_1047485090729303_6539371322504833126_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475457719_1047485090729303_6539371322504833126_n.jpg",
+      "localPath": "/images/wp/2025/01/475457719_1047485090729303_6539371322504833126_n.jpg"
+    },
+    {
+      "id": "1463",
+      "title": "475457719_1047485090729303_6539371322504833126_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475457719_1047485090729303_6539371322504833126_n-1.jpg",
+      "localPath": "/images/wp/2025/01/475457719_1047485090729303_6539371322504833126_n-1.jpg"
+    },
+    {
+      "id": "1464",
+      "title": "475792629_1047484260729386_790722226288607221_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475792629_1047484260729386_790722226288607221_n.jpg",
+      "localPath": "/images/wp/2025/01/475792629_1047484260729386_790722226288607221_n.jpg"
+    },
+    {
+      "id": "1871",
+      "title": "rr2 (1)",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/rr2-1.jpg",
+      "localPath": "/images/wp/2026/01/rr2-1.jpg"
+    },
+    {
+      "id": "1872",
+      "title": "rr2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/rr2.jpg",
+      "localPath": "/images/wp/2026/01/rr2.jpg"
+    },
+    {
+      "id": "1873",
+      "title": "s-g-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/s-g-1.jpg",
+      "localPath": "/images/wp/2026/01/s-g-1.jpg"
+    },
+    {
+      "id": "1874",
+      "title": "s-g-2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/s-g-2.jpg",
+      "localPath": "/images/wp/2026/01/s-g-2.jpg"
+    },
+    {
+      "id": "1875",
+      "title": "s1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/s1.jpg",
+      "localPath": "/images/wp/2026/01/s1.jpg"
+    },
+    {
+      "id": "1876",
+      "title": "s2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/s2.jpg",
+      "localPath": "/images/wp/2026/01/s2.jpg"
+    },
+    {
+      "id": "1877",
+      "title": "t1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/t1.jpg",
+      "localPath": "/images/wp/2026/01/t1.jpg"
+    },
+    {
+      "id": "1878",
+      "title": "t2",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/01/t2.jpg",
+      "localPath": "/images/wp/2026/01/t2.jpg"
+    },
+    {
+      "id": "1907",
+      "title": "Elegant Botanical Oval Frame",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2026/11/Elegant-Botanical-Oval-Frame.png",
+      "localPath": "/images/wp/2026/11/Elegant-Botanical-Oval-Frame.png"
+    },
+    {
+      "id": "1465",
+      "title": "475792629_1047484260729386_790722226288607221_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475792629_1047484260729386_790722226288607221_n-1.jpg",
+      "localPath": "/images/wp/2025/01/475792629_1047484260729386_790722226288607221_n-1.jpg"
+    },
+    {
+      "id": "1476",
+      "title": "475763315_1048616407282838_7289442635265193884_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475763315_1048616407282838_7289442635265193884_n.jpg",
+      "localPath": "/images/wp/2025/01/475763315_1048616407282838_7289442635265193884_n.jpg"
+    },
+    {
+      "id": "1477",
+      "title": "474870118_1048611900616622_8690533320490929513_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/474870118_1048611900616622_8690533320490929513_n.jpg",
+      "localPath": "/images/wp/2025/01/474870118_1048611900616622_8690533320490929513_n.jpg"
+    },
+    {
+      "id": "1478",
+      "title": "472623666_607875468630906_5065499728173770434_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/472623666_607875468630906_5065499728173770434_n.jpg",
+      "localPath": "/images/wp/2025/01/472623666_607875468630906_5065499728173770434_n.jpg"
+    },
+    {
+      "id": "1479",
+      "title": "475731350_1048609657283513_3498398314526005027_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475731350_1048609657283513_3498398314526005027_n.jpg",
+      "localPath": "/images/wp/2025/01/475731350_1048609657283513_3498398314526005027_n.jpg"
+    },
+    {
+      "id": "1480",
+      "title": "476376236_1048608857283593_7977453569948547093_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476376236_1048608857283593_7977453569948547093_n.jpg",
+      "localPath": "/images/wp/2025/01/476376236_1048608857283593_7977453569948547093_n.jpg"
+    },
+    {
+      "id": "1481",
+      "title": "474835158_1048608440616968_3438120965761049868_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/474835158_1048608440616968_3438120965761049868_n.jpg",
+      "localPath": "/images/wp/2025/01/474835158_1048608440616968_3438120965761049868_n.jpg"
+    },
+    {
+      "id": "1482",
+      "title": "475465253_1048607840617028_1740727440411242602_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475465253_1048607840617028_1740727440411242602_n.jpg",
+      "localPath": "/images/wp/2025/01/475465253_1048607840617028_1740727440411242602_n.jpg"
+    },
+    {
+      "id": "1483",
+      "title": "475844834_1048600320617780_7735553876096108206_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475844834_1048600320617780_7735553876096108206_n.jpg",
+      "localPath": "/images/wp/2025/01/475844834_1048600320617780_7735553876096108206_n.jpg"
+    },
+    {
+      "id": "1554",
+      "title": "476295706_918610343772564_3302766707334671222_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476295706_918610343772564_3302766707334671222_n.jpg",
+      "localPath": "/images/wp/2025/01/476295706_918610343772564_3302766707334671222_n.jpg"
+    },
+    {
+      "id": "1555",
+      "title": "476470569_1070383474890907_1411962588181114769_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476470569_1070383474890907_1411962588181114769_n.jpg",
+      "localPath": "/images/wp/2025/01/476470569_1070383474890907_1411962588181114769_n.jpg"
+    },
+    {
+      "id": "1556",
+      "title": "475985791_1050065367137942_8675810101973452213_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475985791_1050065367137942_8675810101973452213_n.jpg",
+      "localPath": "/images/wp/2025/01/475985791_1050065367137942_8675810101973452213_n.jpg"
+    },
+    {
+      "id": "1617",
+      "title": "476572438_1169972087833281_1410626157414839311_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476572438_1169972087833281_1410626157414839311_n.jpg",
+      "localPath": "/images/wp/2025/01/476572438_1169972087833281_1410626157414839311_n.jpg"
+    },
+    {
+      "id": "1618",
+      "title": "476237517_1050667217077757_2013568489085503542_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476237517_1050667217077757_2013568489085503542_n.jpg",
+      "localPath": "/images/wp/2025/01/476237517_1050667217077757_2013568489085503542_n.jpg"
+    },
+    {
+      "id": "1619",
+      "title": "476181878_1050666400411172_3518549882922458234_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476181878_1050666400411172_3518549882922458234_n.jpg",
+      "localPath": "/images/wp/2025/01/476181878_1050666400411172_3518549882922458234_n.jpg"
+    },
+    {
+      "id": "1620",
+      "title": "475865502_1050665640411248_2792087085693933248_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475865502_1050665640411248_2792087085693933248_n.jpg",
+      "localPath": "/images/wp/2025/01/475865502_1050665640411248_2792087085693933248_n.jpg"
+    },
+    {
+      "id": "1621",
+      "title": "475924953_1050665277077951_597719564684737084_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/475924953_1050665277077951_597719564684737084_n.jpg",
+      "localPath": "/images/wp/2025/01/475924953_1050665277077951_597719564684737084_n.jpg"
+    },
+    {
+      "id": "1622",
+      "title": "476016725_1050662757078203_2326930101896805504_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476016725_1050662757078203_2326930101896805504_n.jpg",
+      "localPath": "/images/wp/2025/01/476016725_1050662757078203_2326930101896805504_n.jpg"
+    },
+    {
+      "id": "1623",
+      "title": "476587927_1342315013685514_1644065397024828191_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476587927_1342315013685514_1644065397024828191_n.jpg",
+      "localPath": "/images/wp/2025/01/476587927_1342315013685514_1644065397024828191_n.jpg"
+    },
+    {
+      "id": "1624",
+      "title": "476157094_1051240763687069_6580225224428770502_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476157094_1051240763687069_6580225224428770502_n.jpg",
+      "localPath": "/images/wp/2025/01/476157094_1051240763687069_6580225224428770502_n.jpg"
+    },
+    {
+      "id": "1625",
+      "title": "476780616_1052906396853839_5225803233877605128_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476780616_1052906396853839_5225803233877605128_n.jpg",
+      "localPath": "/images/wp/2025/01/476780616_1052906396853839_5225803233877605128_n.jpg"
+    },
+    {
+      "id": "1626",
+      "title": "477036681_10064414953584969_5355114798921598935_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/477036681_10064414953584969_5355114798921598935_n.jpg",
+      "localPath": "/images/wp/2025/01/477036681_10064414953584969_5355114798921598935_n.jpg"
+    },
+    {
+      "id": "1627",
+      "title": "476418916_1052898820187930_3885741693243796467_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476418916_1052898820187930_3885741693243796467_n.jpg",
+      "localPath": "/images/wp/2025/01/476418916_1052898820187930_3885741693243796467_n.jpg"
+    },
+    {
+      "id": "1628",
+      "title": "476831772_1052822170195595_5832268633533553791_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476831772_1052822170195595_5832268633533553791_n.jpg",
+      "localPath": "/images/wp/2025/01/476831772_1052822170195595_5832268633533553791_n.jpg"
+    },
+    {
+      "id": "1629",
+      "title": "476466011_1125041718906954_721085486117750988_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476466011_1125041718906954_721085486117750988_n.jpg",
+      "localPath": "/images/wp/2025/01/476466011_1125041718906954_721085486117750988_n.jpg"
+    },
+    {
+      "id": "1630",
+      "title": "476381127_1052820906862388_188934796567058262_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476381127_1052820906862388_188934796567058262_n.jpg",
+      "localPath": "/images/wp/2025/01/476381127_1052820906862388_188934796567058262_n.jpg"
+    },
+    {
+      "id": "1631",
+      "title": "476980831_1052820120195800_6352846718192623489_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476980831_1052820120195800_6352846718192623489_n.jpg",
+      "localPath": "/images/wp/2025/01/476980831_1052820120195800_6352846718192623489_n.jpg"
+    },
+    {
+      "id": "1632",
+      "title": "476566926_1252062135892456_9206846748197877234_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/476566926_1252062135892456_9206846748197877234_n.jpg",
+      "localPath": "/images/wp/2025/01/476566926_1252062135892456_9206846748197877234_n.jpg"
+    },
+    {
+      "id": "1735",
+      "title": "605857709_1315974563880353_5662433254355540020_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/605857709_1315974563880353_5662433254355540020_n.jpg",
+      "localPath": "/images/wp/2025/01/605857709_1315974563880353_5662433254355540020_n.jpg"
+    },
+    {
+      "id": "1736",
+      "title": "608425916_18108839965732578_290789198759305543_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/608425916_18108839965732578_290789198759305543_n.jpg",
+      "localPath": "/images/wp/2025/01/608425916_18108839965732578_290789198759305543_n.jpg"
+    },
+    {
+      "id": "1737",
+      "title": "606025218_1315961907214952_7253544114674342886_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/606025218_1315961907214952_7253544114674342886_n.jpg",
+      "localPath": "/images/wp/2025/01/606025218_1315961907214952_7253544114674342886_n.jpg"
+    },
+    {
+      "id": "1738",
+      "title": "607472804_18108889144732578_7739620118012222663_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/607472804_18108889144732578_7739620118012222663_n.jpg",
+      "localPath": "/images/wp/2025/01/607472804_18108889144732578_7739620118012222663_n.jpg"
+    },
+    {
+      "id": "1739",
+      "title": "605138695_1316385823839227_1022234760146749241_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/605138695_1316385823839227_1022234760146749241_n.jpg",
+      "localPath": "/images/wp/2025/01/605138695_1316385823839227_1022234760146749241_n.jpg"
+    },
+    {
+      "id": "1740",
+      "title": "607425637_1316385313839278_833013321238749014_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/607425637_1316385313839278_833013321238749014_n.jpg",
+      "localPath": "/images/wp/2025/01/607425637_1316385313839278_833013321238749014_n.jpg"
+    },
+    {
+      "id": "1741",
+      "title": "606020868_1317157683762041_3544436914263051659_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/606020868_1317157683762041_3544436914263051659_n.jpg",
+      "localPath": "/images/wp/2025/01/606020868_1317157683762041_3544436914263051659_n.jpg"
+    },
+    {
+      "id": "1742",
+      "title": "608184546_1317157270428749_7301901322317728490_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/608184546_1317157270428749_7301901322317728490_n.jpg",
+      "localPath": "/images/wp/2025/01/608184546_1317157270428749_7301901322317728490_n.jpg"
+    },
+    {
+      "id": "1743",
+      "title": "607625029_1317157000428776_8177031541998055900_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/607625029_1317157000428776_8177031541998055900_n.jpg",
+      "localPath": "/images/wp/2025/01/607625029_1317157000428776_8177031541998055900_n.jpg"
+    },
+    {
+      "id": "1745",
+      "title": "605534143_1319464106864732_1238756448979446964_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/605534143_1319464106864732_1238756448979446964_n.jpg",
+      "localPath": "/images/wp/2025/01/605534143_1319464106864732_1238756448979446964_n.jpg"
+    },
+    {
+      "id": "1746",
+      "title": "607354291_1319463760198100_6394647543693519756_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/607354291_1319463760198100_6394647543693519756_n.jpg",
+      "localPath": "/images/wp/2025/01/607354291_1319463760198100_6394647543693519756_n.jpg"
+    },
+    {
+      "id": "1747",
+      "title": "610682273_18109320529732578_9202422930569716587_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/610682273_18109320529732578_9202422930569716587_n.jpg",
+      "localPath": "/images/wp/2025/01/610682273_18109320529732578_9202422930569716587_n.jpg"
+    },
+    {
+      "id": "1748",
+      "title": "610813375_1319462416864901_1100550569308554847_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/610813375_1319462416864901_1100550569308554847_n.jpg",
+      "localPath": "/images/wp/2025/01/610813375_1319462416864901_1100550569308554847_n.jpg"
+    },
+    {
+      "id": "1749",
+      "title": "610128066_18109320853732578_8325762671514747908_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/610128066_18109320853732578_8325762671514747908_n.jpg",
+      "localPath": "/images/wp/2025/01/610128066_18109320853732578_8325762671514747908_n.jpg"
+    },
+    {
+      "id": "1750",
+      "title": "607161901_1319459893531820_2482451521490913272_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/607161901_1319459893531820_2482451521490913272_n.jpg",
+      "localPath": "/images/wp/2025/01/607161901_1319459893531820_2482451521490913272_n.jpg"
+    },
+    {
+      "id": "1751",
+      "title": "608551711_1319459686865174_5081292255110928213_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/608551711_1319459686865174_5081292255110928213_n.jpg",
+      "localPath": "/images/wp/2025/01/608551711_1319459686865174_5081292255110928213_n.jpg"
+    },
+    {
+      "id": "1752",
+      "title": "609171930_1319458933531916_912481782836963274_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/609171930_1319458933531916_912481782836963274_n.jpg",
+      "localPath": "/images/wp/2025/01/609171930_1319458933531916_912481782836963274_n.jpg"
+    },
+    {
+      "id": "1753",
+      "title": "610787265_18109651516732578_2067096480884855131_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/610787265_18109651516732578_2067096480884855131_n.jpg",
+      "localPath": "/images/wp/2025/01/610787265_18109651516732578_2067096480884855131_n.jpg"
+    },
+    {
+      "id": "1754",
+      "title": "609106956_1321795249964951_7368287148225014947_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/609106956_1321795249964951_7368287148225014947_n.jpg",
+      "localPath": "/images/wp/2025/01/609106956_1321795249964951_7368287148225014947_n.jpg"
+    },
+    {
+      "id": "1755",
+      "title": "608478352_1321796776631465_138599937432516916_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/608478352_1321796776631465_138599937432516916_n.jpg",
+      "localPath": "/images/wp/2025/01/608478352_1321796776631465_138599937432516916_n.jpg"
+    },
+    {
+      "id": "1756",
+      "title": "612249539_1321794669965009_8218067908197819721_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/612249539_1321794669965009_8218067908197819721_n.jpg",
+      "localPath": "/images/wp/2025/01/612249539_1321794669965009_8218067908197819721_n.jpg"
+    },
+    {
+      "id": "1757",
+      "title": "611639906_1321794056631737_3513166457553601666_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/611639906_1321794056631737_3513166457553601666_n.jpg",
+      "localPath": "/images/wp/2025/01/611639906_1321794056631737_3513166457553601666_n.jpg"
+    },
+    {
+      "id": "1758",
+      "title": "611785086_1321781949966281_721229341634138883_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/611785086_1321781949966281_721229341634138883_n.jpg",
+      "localPath": "/images/wp/2025/01/611785086_1321781949966281_721229341634138883_n.jpg"
+    },
+    {
+      "id": "1759",
+      "title": "609155661_18109623088732578_7836815492899970735_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/609155661_18109623088732578_7836815492899970735_n.jpg",
+      "localPath": "/images/wp/2025/01/609155661_18109623088732578_7836815492899970735_n.jpg"
+    },
+    {
+      "id": "1760",
+      "title": "608704763_1321777453300064_5578659986539992140_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/608704763_1321777453300064_5578659986539992140_n.jpg",
+      "localPath": "/images/wp/2025/01/608704763_1321777453300064_5578659986539992140_n.jpg"
+    },
+    {
+      "id": "1761",
+      "title": "612193339_1322339529910523_7342811245534747278_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/612193339_1322339529910523_7342811245534747278_n.jpg",
+      "localPath": "/images/wp/2025/01/612193339_1322339529910523_7342811245534747278_n.jpg"
+    },
+    {
+      "id": "1762",
+      "title": "609713803_18109667371732578_7784518825307961750_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/609713803_18109667371732578_7784518825307961750_n.jpg",
+      "localPath": "/images/wp/2025/01/609713803_18109667371732578_7784518825307961750_n.jpg"
+    },
+    {
+      "id": "1763",
+      "title": "612102198_1322343599910116_657210841542742668_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/612102198_1322343599910116_657210841542742668_n.jpg",
+      "localPath": "/images/wp/2025/01/612102198_1322343599910116_657210841542742668_n.jpg"
+    },
+    {
+      "id": "1764",
+      "title": "611310194_1322343236576819_3202878383500533354_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/611310194_1322343236576819_3202878383500533354_n.jpg",
+      "localPath": "/images/wp/2025/01/611310194_1322343236576819_3202878383500533354_n.jpg"
+    },
+    {
+      "id": "1765",
+      "title": "612125768_1322342499910226_5153140879283325042_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/612125768_1322342499910226_5153140879283325042_n.jpg",
+      "localPath": "/images/wp/2025/01/612125768_1322342499910226_5153140879283325042_n.jpg"
+    },
+    {
+      "id": "1766",
+      "title": "610969502_1322342149910261_2567372656473094020_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/610969502_1322342149910261_2567372656473094020_n.jpg",
+      "localPath": "/images/wp/2025/01/610969502_1322342149910261_2567372656473094020_n.jpg"
+    },
+    {
+      "id": "1767",
+      "title": "611180951_18109666687732578_1941674153565842917_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/611180951_18109666687732578_1941674153565842917_n.jpg",
+      "localPath": "/images/wp/2025/01/611180951_18109666687732578_1941674153565842917_n.jpg"
+    },
+    {
+      "id": "1768",
+      "title": "611245249_1322335676577575_4022879637019052629_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/611245249_1322335676577575_4022879637019052629_n.jpg",
+      "localPath": "/images/wp/2025/01/611245249_1322335676577575_4022879637019052629_n.jpg"
+    },
+    {
+      "id": "1769",
+      "title": "616052084_18110223325732578_8358575930114912589_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616052084_18110223325732578_8358575930114912589_n.jpg",
+      "localPath": "/images/wp/2025/01/616052084_18110223325732578_8358575930114912589_n.jpg"
+    },
+    {
+      "id": "1770",
+      "title": "615058240_18110214565732578_3017652937246993753_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615058240_18110214565732578_3017652937246993753_n.jpg",
+      "localPath": "/images/wp/2025/01/615058240_18110214565732578_3017652937246993753_n.jpg"
+    },
+    {
+      "id": "1771",
+      "title": "613475555_18110203066732578_5720457965039338967_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/613475555_18110203066732578_5720457965039338967_n.jpg",
+      "localPath": "/images/wp/2025/01/613475555_18110203066732578_5720457965039338967_n.jpg"
+    },
+    {
+      "id": "1772",
+      "title": "615573906_18110186443732578_6838755907399610195_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615573906_18110186443732578_6838755907399610195_n.jpg",
+      "localPath": "/images/wp/2025/01/615573906_18110186443732578_6838755907399610195_n.jpg"
+    },
+    {
+      "id": "1773",
+      "title": "615812050_1327609096050233_3417782291464803527_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615812050_1327609096050233_3417782291464803527_n.jpg",
+      "localPath": "/images/wp/2025/01/615812050_1327609096050233_3417782291464803527_n.jpg"
+    },
+    {
+      "id": "1774",
+      "title": "615417390_1327608439383632_3898267822513223431_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615417390_1327608439383632_3898267822513223431_n.jpg",
+      "localPath": "/images/wp/2025/01/615417390_1327608439383632_3898267822513223431_n.jpg"
+    },
+    {
+      "id": "1775",
+      "title": "614947170_1327607872717022_4695697457686190579_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/614947170_1327607872717022_4695697457686190579_n.jpg",
+      "localPath": "/images/wp/2025/01/614947170_1327607872717022_4695697457686190579_n.jpg"
+    },
+    {
+      "id": "1776",
+      "title": "613071904_18110294743732578_3068880681421850583_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/613071904_18110294743732578_3068880681421850583_n.jpg",
+      "localPath": "/images/wp/2025/01/613071904_18110294743732578_3068880681421850583_n.jpg"
+    },
+    {
+      "id": "1777",
+      "title": "615708006_1327606486050494_470655724955945670_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615708006_1327606486050494_470655724955945670_n.jpg",
+      "localPath": "/images/wp/2025/01/615708006_1327606486050494_470655724955945670_n.jpg"
+    },
+    {
+      "id": "1778",
+      "title": "615764878_1327605176050625_6570298202940148857_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615764878_1327605176050625_6570298202940148857_n.jpg",
+      "localPath": "/images/wp/2025/01/615764878_1327605176050625_6570298202940148857_n.jpg"
+    },
+    {
+      "id": "1779",
+      "title": "615684863_18110265781732578_3279898311537987210_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615684863_18110265781732578_3279898311537987210_n.jpg",
+      "localPath": "/images/wp/2025/01/615684863_18110265781732578_3279898311537987210_n.jpg"
+    },
+    {
+      "id": "1780",
+      "title": "616092606_1326873372790472_1829592986010903986_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616092606_1326873372790472_1829592986010903986_n.jpg",
+      "localPath": "/images/wp/2025/01/616092606_1326873372790472_1829592986010903986_n.jpg"
+    },
+    {
+      "id": "1781",
+      "title": "615052294_1327617692716040_8453982674351348017_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615052294_1327617692716040_8453982674351348017_n.jpg",
+      "localPath": "/images/wp/2025/01/615052294_1327617692716040_8453982674351348017_n.jpg"
+    },
+    {
+      "id": "1782",
+      "title": "616147441_18110381095732578_1872377911817913767_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616147441_18110381095732578_1872377911817913767_n.jpg",
+      "localPath": "/images/wp/2025/01/616147441_18110381095732578_1872377911817913767_n.jpg"
+    },
+    {
+      "id": "1783",
+      "title": "615149721_1327616546049488_7313173577751154652_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615149721_1327616546049488_7313173577751154652_n.jpg",
+      "localPath": "/images/wp/2025/01/615149721_1327616546049488_7313173577751154652_n.jpg"
+    },
+    {
+      "id": "1784",
+      "title": "615160692_1327616146049528_606379877434120653_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615160692_1327616146049528_606379877434120653_n.jpg",
+      "localPath": "/images/wp/2025/01/615160692_1327616146049528_606379877434120653_n.jpg"
+    },
+    {
+      "id": "1785",
+      "title": "614472955_1327613422716467_4925638013704696262_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/614472955_1327613422716467_4925638013704696262_n.jpg",
+      "localPath": "/images/wp/2025/01/614472955_1327613422716467_4925638013704696262_n.jpg"
+    },
+    {
+      "id": "1786",
+      "title": "614472955_1327613422716467_4925638013704696262_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/614472955_1327613422716467_4925638013704696262_n-1.jpg",
+      "localPath": "/images/wp/2025/01/614472955_1327613422716467_4925638013704696262_n-1.jpg"
+    },
+    {
+      "id": "1787",
+      "title": "615283112_1327612962716513_7836345755360038372_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615283112_1327612962716513_7836345755360038372_n.jpg",
+      "localPath": "/images/wp/2025/01/615283112_1327612962716513_7836345755360038372_n.jpg"
+    },
+    {
+      "id": "1788",
+      "title": "616294338_18110327317732578_3908194419650107285_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616294338_18110327317732578_3908194419650107285_n.jpg",
+      "localPath": "/images/wp/2025/01/616294338_18110327317732578_3908194419650107285_n.jpg"
+    },
+    {
+      "id": "1789",
+      "title": "615833268_1327609649383511_1167109479794752196_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615833268_1327609649383511_1167109479794752196_n.jpg",
+      "localPath": "/images/wp/2025/01/615833268_1327609649383511_1167109479794752196_n.jpg"
+    },
+    {
+      "id": "1791",
+      "title": "615839296_1332286795582463_5489929256859956347_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615839296_1332286795582463_5489929256859956347_n.jpg",
+      "localPath": "/images/wp/2025/01/615839296_1332286795582463_5489929256859956347_n.jpg"
+    },
+    {
+      "id": "1792",
+      "title": "616042674_1332284982249311_6268688325132572748_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616042674_1332284982249311_6268688325132572748_n.jpg",
+      "localPath": "/images/wp/2025/01/616042674_1332284982249311_6268688325132572748_n.jpg"
+    },
+    {
+      "id": "1793",
+      "title": "617495933_1332283732249436_8376717795571999373_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/617495933_1332283732249436_8376717795571999373_n.jpg",
+      "localPath": "/images/wp/2025/01/617495933_1332283732249436_8376717795571999373_n.jpg"
+    },
+    {
+      "id": "1794",
+      "title": "615929526_1332283372249472_5021044429560789673_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615929526_1332283372249472_5021044429560789673_n.jpg",
+      "localPath": "/images/wp/2025/01/615929526_1332283372249472_5021044429560789673_n.jpg"
+    },
+    {
+      "id": "1795",
+      "title": "616151117_1332279348916541_2571941608366614030_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616151117_1332279348916541_2571941608366614030_n.jpg",
+      "localPath": "/images/wp/2025/01/616151117_1332279348916541_2571941608366614030_n.jpg"
+    },
+    {
+      "id": "1796",
+      "title": "617951167_18110886853732578_4966319580897893602_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/617951167_18110886853732578_4966319580897893602_n.jpg",
+      "localPath": "/images/wp/2025/01/617951167_18110886853732578_4966319580897893602_n.jpg"
+    },
+    {
+      "id": "1797",
+      "title": "616615770_1332273538917122_6972669407425399095_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616615770_1332273538917122_6972669407425399095_n.jpg",
+      "localPath": "/images/wp/2025/01/616615770_1332273538917122_6972669407425399095_n.jpg"
+    },
+    {
+      "id": "1798",
+      "title": "618623477_1332272718917204_244528938305553051_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/618623477_1332272718917204_244528938305553051_n.jpg",
+      "localPath": "/images/wp/2025/01/618623477_1332272718917204_244528938305553051_n.jpg"
+    },
+    {
+      "id": "1853",
+      "title": "617090921_1332305125580630_8799983099029697868_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/617090921_1332305125580630_8799983099029697868_n.jpg",
+      "localPath": "/images/wp/2025/01/617090921_1332305125580630_8799983099029697868_n.jpg"
+    },
+    {
+      "id": "1854",
+      "title": "619688340_18110999155732578_716255145481377609_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619688340_18110999155732578_716255145481377609_n.jpg",
+      "localPath": "/images/wp/2025/01/619688340_18110999155732578_716255145481377609_n.jpg"
+    },
+    {
+      "id": "1855",
+      "title": "618359872_1332295948914881_1493123809024041173_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/618359872_1332295948914881_1493123809024041173_n.jpg",
+      "localPath": "/images/wp/2025/01/618359872_1332295948914881_1493123809024041173_n.jpg"
+    },
+    {
+      "id": "1856",
+      "title": "617104390_1332294138915062_3909551116561215192_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/617104390_1332294138915062_3909551116561215192_n.jpg",
+      "localPath": "/images/wp/2025/01/617104390_1332294138915062_3909551116561215192_n.jpg"
+    },
+    {
+      "id": "1857",
+      "title": "619798909_18110959057732578_8464012011789079071_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619798909_18110959057732578_8464012011789079071_n.jpg",
+      "localPath": "/images/wp/2025/01/619798909_18110959057732578_8464012011789079071_n.jpg"
+    },
+    {
+      "id": "1858",
+      "title": "615966113_1332291228915353_4255118862802880327_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/615966113_1332291228915353_4255118862802880327_n.jpg",
+      "localPath": "/images/wp/2025/01/615966113_1332291228915353_4255118862802880327_n.jpg"
+    },
+    {
+      "id": "1859",
+      "title": "616161015_1332290735582069_1301675271238366356_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/616161015_1332290735582069_1301675271238366356_n.jpg",
+      "localPath": "/images/wp/2025/01/616161015_1332290735582069_1301675271238366356_n.jpg"
+    },
+    {
+      "id": "1860",
+      "title": "619285408_18110935684732578_7802801297526274891_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619285408_18110935684732578_7802801297526274891_n.jpg",
+      "localPath": "/images/wp/2025/01/619285408_18110935684732578_7802801297526274891_n.jpg"
+    },
+    {
+      "id": "1861",
+      "title": "619847964_18111047584732578_4316624979032178880_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619847964_18111047584732578_4316624979032178880_n.jpg",
+      "localPath": "/images/wp/2025/01/619847964_18111047584732578_4316624979032178880_n.jpg"
+    },
+    {
+      "id": "1879",
+      "title": "619677174_1335720791905730_5824048484495698357_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619677174_1335720791905730_5824048484495698357_n.jpg",
+      "localPath": "/images/wp/2025/01/619677174_1335720791905730_5824048484495698357_n.jpg"
+    },
+    {
+      "id": "1880",
+      "title": "620484285_18111330226732578_4376913126680740424_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/620484285_18111330226732578_4376913126680740424_n.jpg",
+      "localPath": "/images/wp/2025/01/620484285_18111330226732578_4376913126680740424_n.jpg"
+    },
+    {
+      "id": "1881",
+      "title": "620484285_18111330226732578_4376913126680740424_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/620484285_18111330226732578_4376913126680740424_n-1.jpg",
+      "localPath": "/images/wp/2025/01/620484285_18111330226732578_4376913126680740424_n-1.jpg"
+    },
+    {
+      "id": "1882",
+      "title": "619194230_1335716811906128_3936099782656621313_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619194230_1335716811906128_3936099782656621313_n.jpg",
+      "localPath": "/images/wp/2025/01/619194230_1335716811906128_3936099782656621313_n.jpg"
+    },
+    {
+      "id": "1883",
+      "title": "619194230_1335716811906128_3936099782656621313_n-1",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619194230_1335716811906128_3936099782656621313_n-1.jpg",
+      "localPath": "/images/wp/2025/01/619194230_1335716811906128_3936099782656621313_n-1.jpg"
+    },
+    {
+      "id": "1884",
+      "title": "618716484_1336970575114085_5197326383707531091_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/618716484_1336970575114085_5197326383707531091_n.jpg",
+      "localPath": "/images/wp/2025/01/618716484_1336970575114085_5197326383707531091_n.jpg"
+    },
+    {
+      "id": "1885",
+      "title": "619210084_1336970225114120_6776306245489272825_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619210084_1336970225114120_6776306245489272825_n.jpg",
+      "localPath": "/images/wp/2025/01/619210084_1336970225114120_6776306245489272825_n.jpg"
+    },
+    {
+      "id": "1886",
+      "title": "619239454_1336969431780866_8499833319798262259_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619239454_1336969431780866_8499833319798262259_n.jpg",
+      "localPath": "/images/wp/2025/01/619239454_1336969431780866_8499833319798262259_n.jpg"
+    },
+    {
+      "id": "1887",
+      "title": "619625747_1336968758447600_3317961745397352701_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619625747_1336968758447600_3317961745397352701_n.jpg",
+      "localPath": "/images/wp/2025/01/619625747_1336968758447600_3317961745397352701_n.jpg"
+    },
+    {
+      "id": "1888",
+      "title": "621573659_18111447031732578_4893487836462445206_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/621573659_18111447031732578_4893487836462445206_n.jpg",
+      "localPath": "/images/wp/2025/01/621573659_18111447031732578_4893487836462445206_n.jpg"
+    },
+    {
+      "id": "1889",
+      "title": "619315575_1336966771781132_4593378840543521367_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619315575_1336966771781132_4593378840543521367_n.jpg",
+      "localPath": "/images/wp/2025/01/619315575_1336966771781132_4593378840543521367_n.jpg"
+    },
+    {
+      "id": "1890",
+      "title": "619267559_1336964765114666_8330019811578176246_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/619267559_1336964765114666_8330019811578176246_n.jpg",
+      "localPath": "/images/wp/2025/01/619267559_1336964765114666_8330019811578176246_n.jpg"
+    },
+    {
+      "id": "1892",
+      "title": "682352058_18121160041732578_2802838163100733951_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/682352058_18121160041732578_2802838163100733951_n.jpg",
+      "localPath": "/images/wp/2025/01/682352058_18121160041732578_2802838163100733951_n.jpg"
+    },
+    {
+      "id": "1893",
+      "title": "680906423_18121160110732578_2581676529981578562_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/680906423_18121160110732578_2581676529981578562_n.jpg",
+      "localPath": "/images/wp/2025/01/680906423_18121160110732578_2581676529981578562_n.jpg"
+    },
+    {
+      "id": "1894",
+      "title": "683088377_18121159372732578_8548633979106994187_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/683088377_18121159372732578_8548633979106994187_n.jpg",
+      "localPath": "/images/wp/2025/01/683088377_18121159372732578_8548633979106994187_n.jpg"
+    },
+    {
+      "id": "1895",
+      "title": "684823021_18121821427732578_4093018446690883331_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/684823021_18121821427732578_4093018446690883331_n.jpg",
+      "localPath": "/images/wp/2025/01/684823021_18121821427732578_4093018446690883331_n.jpg"
+    },
+    {
+      "id": "1896",
+      "title": "683695372_18121819312732578_3344620857362432375_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/683695372_18121819312732578_3344620857362432375_n.jpg",
+      "localPath": "/images/wp/2025/01/683695372_18121819312732578_3344620857362432375_n.jpg"
+    },
+    {
+      "id": "1897",
+      "title": "684677262_18121821391732578_9089619007811501182_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/684677262_18121821391732578_9089619007811501182_n.jpg",
+      "localPath": "/images/wp/2025/01/684677262_18121821391732578_9089619007811501182_n.jpg"
+    },
+    {
+      "id": "1898",
+      "title": "683739216_1946752475947739_4811470433772811330_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/683739216_1946752475947739_4811470433772811330_n.jpg",
+      "localPath": "/images/wp/2025/01/683739216_1946752475947739_4811470433772811330_n.jpg"
+    },
+    {
+      "id": "1899",
+      "title": "689009807_1944996959555362_8798830136824392572_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/689009807_1944996959555362_8798830136824392572_n.jpg",
+      "localPath": "/images/wp/2025/01/689009807_1944996959555362_8798830136824392572_n.jpg"
+    },
+    {
+      "id": "1900",
+      "title": "688064582_1308583894669725_945583696383788629_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/688064582_1308583894669725_945583696383788629_n.jpg",
+      "localPath": "/images/wp/2025/01/688064582_1308583894669725_945583696383788629_n.jpg"
+    },
+    {
+      "id": "1901",
+      "title": "689822612_2064506627743476_9062266325579365413_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/689822612_2064506627743476_9062266325579365413_n.jpg",
+      "localPath": "/images/wp/2025/01/689822612_2064506627743476_9062266325579365413_n.jpg"
+    },
+    {
+      "id": "1902",
+      "title": "694926608_1317156903891958_2772438264616054960_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/694926608_1317156903891958_2772438264616054960_n.jpg",
+      "localPath": "/images/wp/2025/01/694926608_1317156903891958_2772438264616054960_n.jpg"
+    },
+    {
+      "id": "1903",
+      "title": "706711544_18123883897732578_4244866470229569320_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/706711544_18123883897732578_4244866470229569320_n.jpg",
+      "localPath": "/images/wp/2025/01/706711544_18123883897732578_4244866470229569320_n.jpg"
+    },
+    {
+      "id": "1904",
+      "title": "704726300_2198865237534517_2201281912780314222_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/704726300_2198865237534517_2201281912780314222_n.jpg",
+      "localPath": "/images/wp/2025/01/704726300_2198865237534517_2201281912780314222_n.jpg"
+    },
+    {
+      "id": "1905",
+      "title": "706155143_18123883195732578_2644518015725097565_n",
+      "url": "https://baroqueinvites.com/wp-content/uploads/2025/01/706155143_18123883195732578_2644518015725097565_n.jpg",
+      "localPath": "/images/wp/2025/01/706155143_18123883195732578_2644518015725097565_n.jpg"
+    }
+  ],
+  "pages": [
+    {
+      "id": "512",
+      "title": "Home Page",
+      "slug": "home-page",
+      "status": "publish",
+      "postType": "page",
+      "content": "<h1>See what you got</h1>\t\t\t\t\n\t\t\t\t\t<h2>Wedding Invites</h2>\t\t\t\t\n\t\t\t\t\t<h1>See what you got</h1>\t\t\t\t\n\t\t\t\t\t<h2>Favor | Custom Boxes</h2>\t\t\t\t\n\t\t\tSatisfied Customers\t\t\t\n\t\t\t\t0\n\t\t\t\t+\n\t\t\tYears\t\t\t\n\t\t\t\t0\n\t\t\t\t+\n\t\t\tCustom Designs\t\t\t\n\t\t\t\t0\n\t\t\t\t+\n\t\t\t\t\t<h1>Who we are</h1>\t\t\t\t\n\t\t\t\t\t<h2>At Baroque Invites, we believe that every wedding deserves a story told through timeless &amp; elegant invitations.</h2>\t\t\t\t\n\t\t\t\t\t<h2>At Baroque Invites, we believe that every wedding deserves a story told through timeless and elegant invitations.</h2>\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2000\" height=\"2000\" src=\"https://baroqueinvites.com/wp-content/uploads/2025/02/Designers.png\" alt=\"\" srcset=\"https://baroqueinvites.com/wp-content/uploads/2025/02/Designers.png 2000w, https://baroqueinvites.com/wp-content/uploads/2025/02/Designers-300x300.png 300w, https://baroqueinvites.com/wp-content/uploads/2025/02/Designers-1024x1024.png 1024w, https://baroqueinvites.com/wp-content/uploads/2025/02/Designers-150x150.png 150w, https://baroqueinvites.com/wp-content/uploads/2025/02/Designers-768x768.png 768w, https://baroqueinvites.com/wp-content/uploads/2025/02/Designers-1536x1536.png 1536w\" sizes=\"(max-width: 2000px) 100vw, 2000px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t<h2>Creative Designs</h2>\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2000\" height=\"2000\" src=\"https://baroqueinvites.com/wp-content/uploads/2025/02/sample.png\" alt=\"\" srcset=\"https://baroqueinvites.com/wp-content/uploads/2025/02/sample.png 2000w, https://baroqueinvites.com/wp-content/uploads/2025/02/sample-300x300.png 300w, https://baroqueinvites.com/wp-content/uploads/2025/02/sample-1024x1024.png 1024w, https://baroqueinvites.com/wp-content/uploads/2025/02/sample-150x150.png 150w, https://baroqueinvites.com/wp-content/uploads/2025/02/sample-768x768.png 768w, https://baroqueinvites.com/wp-content/uploads/2025/02/sample-1536x1536.png 1536w\" sizes=\"(max-width: 2000px) 100vw, 2000px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t<h2>Sample Testing</h2>\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2000\" height=\"2000\" src=\"https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery.png\" alt=\"\" srcset=\"https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery.png 2000w, https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery-300x300.png 300w, https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery-1024x1024.png 1024w, https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery-150x150.png 150w, https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery-768x768.png 768w, https://baroqueinvites.com/wp-content/uploads/2025/02/Delivery-1536x1536.png 1536w\" sizes=\"(max-width: 2000px) 100vw, 2000px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t<h2>4-5 Days Delivery</h2>\t\t\t\t\n\t\t<p>With a passion for creativity and an eye for perfection, we specialize in crafting bespoke designs that capture the spirit of your special day.</p><p> </p><p>From luxurious foiled prints to custom-crafted designs, our invitations are more than just cards—they are keepsakes of your most cherished moments. With years of expertise and a commitment to quality, we’ve proudly served couples across Pakistan and the UK, turning their dreams into reality with impeccable craftsmanship and style.</p>\t\t\n\t\t\t\t\t<h1>Get in touch</h1>\t\t\t\t\n\t\t\t\t\t<h2>Contact Us</h2>\t\t\t\t\n\t\t\t\t\t\t\t<ul>\n\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"tel:+923177474736\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M192 208c0-17.67-14.33-32-32-32h-16c-35.35 0-64 28.65-64 64v48c0 35.35 28.65 64 64 64h16c17.67 0 32-14.33 32-32V208zm176 144c35.35 0 64-28.65 64-64v-48c0-35.35-28.65-64-64-64h-16c-17.67 0-32 14.33-32 32v112c0 17.67 14.33 32 32 32h16zM256 0C113.18 0 4.58 118.83 0 256v16c0 8.84 7.16 16 16 16h16c8.84 0 16-7.16 16-16v-16c0-114.69 93.31-208 208-208s208 93.31 208 208h-.12c.08 2.43.12 165.72.12 165.72 0 23.35-18.93 42.28-42.28 42.28H320c0-26.51-21.49-48-48-48h-32c-26.51 0-48 21.49-48 48s21.49 48 48 48h181.72c49.86 0 90.28-40.42 90.28-90.28V256C507.42 118.83 398.82 0 256 0z\"></path></svg>\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t+92 317 7474 736\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z\"></path></svg>\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\thello@baroqueinvites.com\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t<p>Whether you’re ready to place an order, need a custom design, or have questions about our services, we’re here to help! Fill out the form below, and we’ll get back to you as soon as possible.</p>[contact-form-7 id=\"3cac8cf\" title=\"Latest File Form\"][instagram feed=\"1453\"]\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"1382\" height=\"809\" src=\"https://baroqueinvites.com/wp-content/uploads/2025/02/logo.png\" alt=\"\" srcset=\"https://baroqueinvites.com/wp-content/uploads/2025/02/logo.png 1382w, https://baroqueinvites.com/wp-content/uploads/2025/02/logo-300x176.png 300w, https://baroqueinvites.com/wp-content/uploads/2025/02/logo-1024x599.png 1024w, https://baroqueinvites.com/wp-content/uploads/2025/02/logo-768x450.png 768w\" sizes=\"(max-width: 1382px) 100vw, 1382px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t<p>E-mail</p>\t\t\n\t\t\t\t\t<h1>hello@baroqueinvites.com</h1>\t\t\t\t\n\t\t<p>Phone Number</p>\t\t\n\t\t\t\t\t<h1><a href=\"tel:+923177474736\">+92 317 7474 736</a></h1>\t\t\t\t\n\t\t\t\t\t<h2>At Baroque Invites, we believe that every wedding deserves a story told through timeless &amp; elegant invitations.</h2>\t\t\t\t\n\t\t<p>© 2025 Baroque Invites. All rights reserved</p><p><a href=\"http://www.baroqueinvites.com/privacy-policy\">Privacy Policy</a></p>"
+    },
+    {
+      "id": "1521",
+      "title": "Privacy policy",
+      "slug": "privacy-policy",
+      "status": "publish",
+      "postType": "page",
+      "content": ""
+    }
+  ],
+  "posts": [
+    {
+      "id": "508",
+      "title": "Home",
+      "slug": "home",
+      "status": "publish",
+      "postType": "post",
+      "content": ""
+    }
+  ],
+  "templates": [
+    {
+      "id": "503",
+      "title": "Default Kit",
+      "slug": "default-kit",
+      "status": "publish",
+      "postType": "elementor_library",
+      "content": ""
+    },
+    {
+      "id": "505",
+      "title": "Sticky Side Navigation 1",
+      "slug": "sticky-side-navigation-1",
+      "status": "publish",
+      "postType": "elementor_library",
+      "content": "<img width=\"2000\" height=\"1092\" src=\"https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1.png\" alt=\"\" srcset=\"https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1.png 2000w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-300x164.png 300w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-1024x559.png 1024w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-768x419.png 768w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-1536x839.png 1536w\" sizes=\"(max-width: 2000px) 100vw, 2000px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2000\" height=\"1092\" src=\"https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1.png\" alt=\"\" srcset=\"https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1.png 2000w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-300x164.png 300w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-1024x559.png 1024w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-768x419.png 768w, https://baroqueinvites.com/wp-content/uploads/2025/01/Untitled-1-1536x839.png 1536w\" sizes=\"(max-width: 2000px) 100vw, 2000px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t<a href=\"https://www.facebook.com/BaroqueInvits\" target=\"_blank\">\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t<svg viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t\t<a href=\"https://www.instagram.com/BaroqueInvite\" target=\"_blank\">\n\t\t\t\t\t\tInstagram\n\t\t\t\t\t\t<svg viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t\t<a href=\"https://www.tiktok.com/@baroqueinvites0\" target=\"_blank\">\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t<svg viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z\"></path></svg>\t\t\t\t\t</a>\n\t\t<p style=\"font-size: 20px; line-height: 1.3; font-family: Arial, sans-serif; display: inline-block;\">© Copyrights reserved 2025</p>"
+    }
+  ],
+  "failed": []
+}

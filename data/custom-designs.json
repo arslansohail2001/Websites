@@ -1,0 +1,19 @@
+{
+  "inv_1": {
+    "_id": "inv_1",
+    "title": "New Arrival Suite 1",
+    "category": "New Arrival",
+    "galleryType": "invites",
+    "imageUrl": "/assets/invites/tri-1.jpg",
+    "altText": "Baroque luxury New Arrival invitation 1",
+    "order": 2,
+    "featured": true,
+    "sizeSpec": "Card: 5\" × 7\" (127 × 178 mm) · Envelope: 5.25\" × 7.25\" (Custom die-cut sizes available upon request).",
+    "includeSpec": "Outer Luxury Foil Envelope, Main Invitation Card, Event/RSVP Insert, & Custom Embossed Wax Seal Medallion.",
+    "moqSpec": "50 pieces",
+    "subImages": [
+      "/assets/invites/tri-1.jpg",
+      "/uploads/1797501843181-612193339_1322339529910523_7342811245534747278_n.jpg"
+    ]
+  }
+}
